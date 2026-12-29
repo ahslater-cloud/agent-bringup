@@ -1,0 +1,1834 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ns1="http://www.w3.org/1999/xlink" width="8.5in" height="11in" viewBox="0 0 612 792"><title>Claude schematic symbols</title><defs><symbol id="GND2" viewBox="36 36 9 10.5" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="GND2" data-pins="[]"><title>GND2</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(87,72) rotate(90)">
+				
+				<path d="M0 82.5 L6 82.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g>
+				
+				<path d="M4.57 82.5 L0 78 L9 78 L4.57 82.5 Z" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="GND" viewBox="36 36 9 8.95571" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="GND" data-pins="[{&quot;name&quot;: &quot;1&quot;, &quot;x&quot;: 4.5, &quot;y&quot;: -0.001, &quot;dir&quot;: &quot;up&quot;}]"><title>GND</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(85.4557,72) rotate(90)">
+				
+				<path d="M0 80.96 L4.46 80.96" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(0,-4.50001)">
+				
+				<path d="M0 80.96 L9 80.96" style="stroke:#000000;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(1.6875,-2.25001)">
+				
+				<path d="M0 80.96 L5.62 80.96" style="stroke:#000000;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(3.375,1.42109E-14)">
+				
+				<path d="M0 80.96 L2.25 80.96" style="stroke:#000000;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="1" r="0.5" cx="40.5" cy="35.999" style="fill:none;stroke:none" /></symbol><symbol id="VDD" viewBox="36 36 13.5 12.119" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="VDD" data-pins="[{&quot;name&quot;: &quot;1&quot;, &quot;x&quot;: 6.754, &quot;y&quot;: 12.119, &quot;dir&quot;: &quot;down&quot;}]"><title>VDD</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(90.8568,73.5502) rotate(89.8968)">
+				
+				<path d="M0 84.12 L10.42 84.12" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(13.5,157.821) rotate(180)">
+				
+				<path d="M0 84.12 L13.5 84.12" style="stroke:#000000;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="1" r="0.5" cx="42.754" cy="48.119" style="fill:none;stroke:none" /></symbol><symbol id="res" viewBox="36 36 18 9" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="res" data-pins="[{&quot;name&quot;: &quot;1&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 4.5, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;2&quot;, &quot;x&quot;: 18.0, &quot;y&quot;: 4.5, &quot;dir&quot;: &quot;right&quot;}]"><title>res</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<path d="M0 76.5 L2.73 76.5 L4.23 72 L7.23 81 L10.23 72 L13.23 81 L15 76.5 L18 76.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+		</g>
+	</g>
+<circle class="pin" data-pin="1" r="0.5" cx="36" cy="40.5" style="fill:none;stroke:none" /><circle class="pin" data-pin="2" r="0.5" cx="54" cy="40.5" style="fill:none;stroke:none" /></symbol><symbol id="cap" viewBox="36 36 9 18" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="cap" data-pins="[{&quot;name&quot;: &quot;1&quot;, &quot;x&quot;: 4.5, &quot;y&quot;: 18.0, &quot;dir&quot;: &quot;down&quot;}, {&quot;name&quot;: &quot;2&quot;, &quot;x&quot;: 4.5, &quot;y&quot;: -0.0, &quot;dir&quot;: &quot;up&quot;}]"><title>cap</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(94.5,72) rotate(90)">
+				
+				<path d="M0 90 L6.75 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(-85.5,90) rotate(-90)">
+				
+				<path d="M0 90 L6.75 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(0,-7.31252)">
+				
+				<path d="M0 90 L9 90" style="stroke:#000000;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(0,-10.6875)">
+				
+				<path d="M0 90 L9 90" style="stroke:#000000;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="1" r="0.5" cx="40.5" cy="54" style="fill:none;stroke:none" /><circle class="pin" data-pin="2" r="0.5" cx="40.5" cy="36" style="fill:none;stroke:none" /></symbol><symbol id="ind" viewBox="36 36 27 8.31347" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="ind" data-pins="[{&quot;name&quot;: &quot;1&quot;, &quot;x&quot;: 27.0, &quot;y&quot;: 4.245, &quot;dir&quot;: &quot;right&quot;}, {&quot;name&quot;: &quot;2&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 4.526, &quot;dir&quot;: &quot;left&quot;}]"><title>ind</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<path d="M27 76.25 A5.73309 4.23736 -68.07 0 0 23.06 72.03 A5.18157 4.15595 -50.31 0 0 18.56 78.78 A1.99694 1.99694 -141.5        0 0 22.5 78.21 A6.19532 4.04929 -105.98 0 0 17.16 72.03 A6.30471 5.16414 -90 0 0 11.53 78.78 A1.87617 1.87617        -0.06 0 0 15.19 78.78 A4.7799 3.27294 -113.56 0 0 10.41 72.03 A5.06924 4.10837 -47.17 0 0 5.06 79.06 A1.75841        1.56096 -3.37 0 0 8.44 79.06 A4.58447 3.4767 -125.22 0 0 3.94 72.03 A3.53005 2.11803 -54.6 0 0 0 76.53" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+		</g>
+	</g>
+<circle class="pin" data-pin="1" r="0.5" cx="63" cy="40.245" style="fill:none;stroke:none" /><circle class="pin" data-pin="2" r="0.5" cx="36" cy="40.526" style="fill:none;stroke:none" /></symbol><symbol id="Diode" viewBox="36 36 13.5 18" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Diode" data-pins="[{&quot;name&quot;: &quot;anode&quot;, &quot;x&quot;: 6.754, &quot;y&quot;: 18.0, &quot;dir&quot;: &quot;down&quot;}, {&quot;name&quot;: &quot;cathode&quot;, &quot;x&quot;: 6.754, &quot;y&quot;: -0.0, &quot;dir&quot;: &quot;up&quot;}]"><title>Diode</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(-76.5,86.8235) rotate(-90)">
+				
+				<path d="M0 76.5 L11.65 83.25 L0 90 L0 76.5 Z" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(1.28328,-14.8235)">
+				
+				<path d="M0 90 L11.34 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-83.228,73.185) rotate(-88.7321)">
+				
+				<path d="M0 90 L3.18 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(96.6937,85.2453) rotate(88.9952)">
+				
+				<path d="M0 90 L3.18 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="anode" r="0.5" cx="42.754" cy="54" style="fill:none;stroke:none" /><circle class="pin" data-pin="cathode" r="0.5" cx="42.754" cy="36" style="fill:none;stroke:none" /></symbol><symbol id="Diode2" viewBox="36 36 13.5 18" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Diode2" data-pins="[{&quot;name&quot;: &quot;anode&quot;, &quot;x&quot;: 6.754, &quot;y&quot;: 18.0, &quot;dir&quot;: &quot;down&quot;}, {&quot;name&quot;: &quot;cathode&quot;, &quot;x&quot;: 6.754, &quot;y&quot;: -0.0, &quot;dir&quot;: &quot;up&quot;}]"><title>Diode2</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(-76.5,86.8235) rotate(-90)">
+				
+				<path d="M0 76.5 L11.65 83.25 L0 90 L0 76.5 Z" style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(0,-14.8235)">
+				
+				<path d="M0 90 L13.5 90" style="stroke:#000000;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-83.25,79.3125) rotate(-90)">
+				
+				<path d="M0 90 L7.31 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(96.75,84.9375) rotate(90)">
+				
+				<path d="M0 90 L5.06 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="anode" r="0.5" cx="42.754" cy="54" style="fill:none;stroke:none" /><circle class="pin" data-pin="cathode" r="0.5" cx="42.754" cy="36" style="fill:none;stroke:none" /></symbol><symbol id="Antenna" viewBox="36 36 9 9" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Antenna" data-pins="[]"><title>Antenna</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(0,-4.575)">
+				
+				<path d="M4.43 81 L0 76.57 L9 76.57 L4.43 81 Z" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-76.4891,82.3277) rotate(-90.9392)">
+				
+				<path d="M0 81 L4.58 81" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="Switch" viewBox="36 36 18 9.71342" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Switch" data-pins="[{&quot;name&quot;: &quot;1&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 9.001, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;2&quot;, &quot;x&quot;: 18.0, &quot;y&quot;: 9.001, &quot;dir&quot;: &quot;right&quot;}]"><title>Switch</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(0,-0.713424)">
+				
+				<g>
+					
+					<path d="M0 81.71 L3.6 81.71 L14.35 72.71" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(14.9625,0)">
+					
+					<path d="M0 81.71 L3.04 81.71" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+				</g>
+			</g>
+			<g transform="translate(3.01828,0)">
+				
+				<ellipse cx="0.703125" cy="81.0455" rx="0.703125" ry="0.667969" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(14.3437,0)">
+				
+				<ellipse cx="0.703125" cy="81.0455" rx="0.703125" ry="0.667969" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="1" r="0.5" cx="36" cy="45.001" style="fill:none;stroke:none" /><circle class="pin" data-pin="2" r="0.5" cx="54" cy="45.001" style="fill:none;stroke:none" /></symbol><symbol id="Switch_2" viewBox="36 36 16.6844 9.49761" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Switch 2" data-pins="[]"><title>Switch 2</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(7.99361E-15,-4.71637)">
+				
+				<path d="M0 81.5 L3.12 81.5 L12.42 77.24" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(12.0438,-8.65386)">
+				
+				<ellipse cx="0.421875" cy="81.0757" rx="0.421875" ry="0.421875" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(11.8815,-7.10543E-14)">
+				
+				<ellipse cx="0.421875" cy="81.0757" rx="0.421875" ry="0.421875" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(12.4231,-0.562485)">
+				
+				<path d="M0 81.5 L4.26 81.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(12.4231,-8.93514)">
+				
+				<path d="M0 81.5 L4.26 81.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="sine" viewBox="36 36 8.4375 8.4375" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="sine" data-pins="[]"><title>sine</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<g>
+					
+					<ellipse cx="4.21875" cy="76.2188" rx="4.21875" ry="4.21875" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(1.96875,-4.34356)">
+				
+				<path d="M0 80.44 L0.06 80.21 L0.2 79.75 L0.36 79.25 L0.51 78.83 L0.64 78.5 L0.75 78.26 L0.84 78.09 L0.94 77.97 L1.03         77.89 L1.03 77.89 L1.12 77.87" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(3.09375,-4.34356)">
+				
+				<path d="M1.12 80.44 L1.06 80.21 L0.92 79.75 L0.76 79.25 L0.62 78.83 L0.49 78.5 L0.38 78.26 L0.28 78.09 L0.19 77.97         L0.09 77.89 L0.09 77.89 L0 77.87" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(4.21875,-1.70071)">
+				
+				<path d="M0 77.79 L0.06 78.03 L0.2 78.5 L0.36 79.01 L0.51 79.45 L0.64 79.79 L0.75 80.03 L0.84 80.2 L0.94 80.33 L1.03         80.41 L1.03 80.41 L1.12 80.44" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(5.34375,-1.70071)">
+				
+				<path d="M1.12 77.79 L1.06 78.03 L0.92 78.5 L0.76 79.01 L0.62 79.45 L0.49 79.79 L0.38 80.03 L0.28 80.2 L0.19 80.33         L0.09 80.41 L0.09 80.41 L0 80.44" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="current_source" viewBox="36 36 9 9" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="current source" data-pins="[]"><title>current source</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<ellipse cx="4.5" cy="76.5" rx="4.5" ry="4.5" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(2.98,-1.1625)">
+				
+				<path d="M1.52 81 L1.52 74.32 L0 75.9" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-55.123,128.038) rotate(-131.009)">
+				
+				<path d="M0 81 L2.29 81" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="VDC" viewBox="36 36 9.21876 8.57698" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="VDC" data-pins="[{&quot;name&quot;: &quot;plus&quot;, &quot;x&quot;: 4.997, &quot;y&quot;: 0.002, &quot;dir&quot;: &quot;up&quot;}, {&quot;name&quot;: &quot;minus&quot;, &quot;x&quot;: 4.997, &quot;y&quot;: 8.44, &quot;dir&quot;: &quot;down&quot;}]"><title>VDC</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(0.781255,-0.139476)">
+				
+				<ellipse cx="4.21875" cy="76.3582" rx="4.21875" ry="4.21875" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-0.562504,-4.10161)">
+				
+				
+				
+				
+				<rect x="0" y="76.4725" width="8.4375" height="4.10448" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="4" y="80.32" style="fill:#000000;font-family:Calibri;font-size:0.499992em">+</text>			</g>
+			<g transform="translate(-4.62571E-06,-0.331086)">
+				
+				
+				
+				
+				<rect x="0" y="76.4725" width="8.4375" height="4.10448" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="4" y="80.32" style="fill:#000000;font-family:Calibri;font-size:0.499992em">-</text>			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="plus" r="0.5" cx="40.997" cy="36.002" style="fill:none;stroke:none" /><circle class="pin" data-pin="minus" r="0.5" cx="40.997" cy="44.44" style="fill:none;stroke:none" /></symbol><symbol id="Inoise" viewBox="36 36 9.09784 9.09784" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Inoise" data-pins="[]"><title>Inoise</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<ellipse cx="4.54892" cy="76.5489" rx="4.54892" ry="4.54892" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(3.7687,-4.72659)">
+				
+				<path d="M0.77 81.1 L0.77 77.7 L0 78.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-51.8834,131.239) rotate(-135)">
+				
+				<path d="M0 81.1 L1.31 81.1" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(1.52362,-1.09824)">
+				
+				<path d="M0 79.68 L0.57 77.7 L0.85 78.83 L1.13 77.98 L1.42 80.81 L1.7 78.26 L1.98 80.53 L2.27 79.4 L2.55 80.53 L2.83         77.7 L3.12 79.4 L3.4 77.7 L3.69 79.96 L3.97 79.11 L4.25 80.53 L4.54 78.26 L4.82 81.1 L5.1 77.7 L5.39         80.25 L5.95 78.83" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="gm_120" viewBox="36 36 12.529 12.529" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="gm.120" data-pins="[]"><title>gm.120</title><defs id="gm_120--Markers">
+		<g id="gm_120--lend1">
+			<path d="M 1 -1 L 0 0 L 1 1 " style="stroke-linecap:round;stroke-linejoin:round;fill:none" />
+		</g>
+		<marker id="gm_120--mrkr1-9" orient="auto" markerUnits="strokeWidth" overflow="visible" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.50980392156863">
+			<use ns1:href="#gm_120--lend1" transform="scale(-1.9615384615385,-1.9615384615385) " />
+		</marker>
+	</defs>
+	<g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(59.7711,18.394) rotate(45)">
+				
+				<rect x="0" y="75.8103" width="9" height="8.71875" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(90.7936,74.8895) rotate(90)">
+				
+				<path d="M0 84.53 L6.75 84.53" style="marker-end:url(#gm_120--mrkr1-9);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="VNoise" viewBox="36 36 18 18" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="VNoise" data-pins="[]"><title>VNoise</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<g>
+					
+					<ellipse cx="9" cy="81" rx="9" ry="9" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(1.49671,-3.99391)">
+				
+				<path d="M0 86.43 L1.43 81.42 L2.14 84.28 L2.86 82.14 L3.57 89.29 L4.29 82.85 L5 88.57 L5.72 85.71 L6.43 88.57 L7.15         81.42 L7.86 85.71 L8.58 81.42 L9.29 87.14 L10 85 L10.72 88.57 L11.43 82.85 L12.15 90 L12.86 81.42 L13.58         87.86 L15.01 84.28" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(11.6579,165.319) rotate(180)">
+				
+				
+				
+				
+				<rect x="0" y="86.0625" width="5.31585" height="3.9375" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="1.16" y="92.46" style="fill:#000000;font-family:Calibri;font-size:0.499992em">+</text>			</g>
+			<g transform="translate(5.37165,-1.5818)">
+				
+				
+				
+				
+				<rect x="0" y="84.2129" width="7.25669" height="5.7871" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="2.71" y="90.61" style="fill:#000000;font-family:Calibri;font-size:0.499992em">-</text>			</g>
+		</g>
+	</g>
+</symbol><symbol id="Q-select" viewBox="36 36 9 9" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Q-select" data-pins="[]"><title>Q-select</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<g>
+					
+					<ellipse cx="4.5" cy="76.5" rx="4.5" ry="4.5" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(1.89844,-2.08124)">
+				
+				<g>
+					
+					<ellipse cx="2.60156" cy="78.4687" rx="2.60156" ry="2.53126" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(3.65625,-6.29999)">
+				
+				<g>
+					
+					<ellipse cx="0.843752" cy="80.1562" rx="0.843752" ry="0.843752" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(1.12499,-3.65625)">
+				
+				<g>
+					
+					<ellipse cx="0.843752" cy="80.1562" rx="0.843752" ry="0.843752" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(6.18749,-3.65625)">
+				
+				<g>
+					
+					<ellipse cx="0.843752" cy="80.1562" rx="0.843752" ry="0.843752" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(3.65625,-1.23749)">
+				
+				<g>
+					
+					<ellipse cx="0.843752" cy="80.1562" rx="0.843752" ry="0.843752" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="Node" viewBox="36 36 10.125 4.49999" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Node" data-pins="[{&quot;name&quot;: &quot;1&quot;, &quot;x&quot;: 4.68, &quot;y&quot;: 2.254, &quot;dir&quot;: &quot;left&quot;}]"><title>Node</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(-7.99361E-15,-1.125)">
+				
+				<g transform="translate(0,-1.125)">
+					
+					<path d="M0 76.5 L9 76.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+				</g>
+			</g>
+			<g transform="translate(4.67763,1.42109E-14)">
+				
+				<ellipse cx="2.25" cy="74.25" rx="2.25" ry="2.25" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="1" r="0.5" cx="40.68" cy="38.254" style="fill:none;stroke:none" /></symbol><symbol id="Dot" viewBox="36 36 2.25 2.25" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Dot" data-pins="[]"><title>Dot</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<ellipse cx="1.125" cy="73.125" rx="1.125" ry="1.125" style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+		</g>
+	</g>
+</symbol><symbol id="Master_187" viewBox="36 36 4.5 4.50001" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Master.187" data-pins="[]"><title>Master.187</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(-49.5938,130.594) rotate(-135)">
+				
+				<path d="M0 76.5 L6.36 76.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(58.5937,126.094) rotate(135)">
+				
+				<path d="M0 76.5 L6.36 76.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="Master_192" viewBox="36 36 5.80645 5.625" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Master.192" data-pins="[]"><title>Master.192</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<rect x="0" y="72" width="5.80645" height="5.625" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(0.653226,-0.562494)">
+				
+				<g transform="translate(-50.3893,132.514) rotate(-135)">
+					
+					<path d="M0 77.62 L6.36 77.62" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(59.3892,128.014) rotate(135)">
+					
+					<path d="M0 77.62 L6.36 77.62" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="VNoise_alt" viewBox="36 36 10.125 10.6579" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="VNoise_alt" data-pins="[]"><title>VNoise_alt</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(1.02716,-0.435058)">
+				
+				<g>
+					
+					<ellipse cx="4.54892" cy="78.109" rx="4.54892" ry="4.54892" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(3.32608,-3.69826)">
+				
+				<path d="M0 81.59 L0.43 80.09 L0.64 80.94 L0.86 80.3 L1.07 82.44 L1.29 80.52 L1.5 82.23 L1.71 81.37 L1.93 82.23 L2.14         80.09 L2.36 81.37 L2.57 80.09 L2.79 81.8 L3 81.16 L3.21 82.23 L3.43 80.52 L3.64 82.66 L3.86 80.09 L4.07         82.02 L4.5 80.94" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(3.17246E-14,-5.03289)">
+				
+				
+				
+				
+				<rect x="0" y="77.0329" width="4.07812" height="5.625" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="4" y="81.65" style="fill:#000000;font-family:Calibri;font-size:0.499992em">+</text>			</g>
+			<g transform="translate(0.592105,1.42109E-14)">
+				
+				
+				
+				
+				<rect x="0" y="77.0329" width="4.07812" height="5.625" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="4" y="81.65" style="fill:#000000;font-family:Calibri;font-size:0.499992em">-</text>			</g>
+		</g>
+	</g>
+</symbol><symbol id="NMOS" viewBox="36 36 14.1732 14.1732" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="NMOS" data-pins="[{&quot;name&quot;: &quot;gate&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 7.088, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;drain&quot;, &quot;x&quot;: 14.177, &quot;y&quot;: -0.004, &quot;dir&quot;: &quot;up&quot;}, {&quot;name&quot;: &quot;source&quot;, &quot;x&quot;: 14.177, &quot;y&quot;: 14.173, &quot;dir&quot;: &quot;down&quot;}]"><title>NMOS</title><defs id="NMOS--Markers">
+		<g id="NMOS--lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none" />
+		</g>
+		<marker id="NMOS--mrkr4-10" refX="3.6826923076923" orient="auto" markerUnits="strokeWidth" overflow="visible" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.50980392156863">
+			<use ns1:href="#NMOS--lend4" transform="scale(1.9615384615385) " />
+		</marker>
+	</defs>
+	<g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(5.66929,-11.3386)">
+				
+				<path d="M0 86.17 L8.5 86.17" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(14.1732,169.512) rotate(180)">
+				
+				<path d="M5.52 86.17 L5.88 86.17 L8.5 86.17" style="marker-start:url(#NMOS--mrkr4-10);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(2.67409,165.26) rotate(180)">
+				
+				<path d="M0 86.17 L2.67 86.17" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-80.5039,84.4725) rotate(-90)">
+				
+				<path d="M0 86.17 L10.77 86.17" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-83.4991,83.3386) rotate(-90)">
+				
+				<path d="M0 86.17 L8.5 86.17" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(100.346,83.3386) rotate(90)">
+				
+				<path d="M0 86.17 L2.83 86.17" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(100.346,72) rotate(90)">
+				
+				<path d="M0 86.17 L2.83 86.17" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(14.1732,169.512) rotate(180)">
+				
+				<path d="M0 86.17 L3.29 86.17" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="gate" r="0.5" cx="36" cy="43.088" style="fill:none;stroke:none" /><circle class="pin" data-pin="drain" r="0.5" cx="50.177" cy="35.996" style="fill:none;stroke:none" /><circle class="pin" data-pin="source" r="0.5" cx="50.177" cy="50.173" style="fill:none;stroke:none" /></symbol><symbol id="NMOS2" viewBox="36 36 17.5482 18" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="NMOS2" data-pins="[{&quot;name&quot;: &quot;gate&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 9.0, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;drain&quot;, &quot;x&quot;: 17.46, &quot;y&quot;: 0.0, &quot;dir&quot;: &quot;up&quot;}, {&quot;name&quot;: &quot;source&quot;, &quot;x&quot;: 17.46, &quot;y&quot;: 18.0, &quot;dir&quot;: &quot;down&quot;}]"><title>NMOS2</title><defs id="NMOS2--Markers">
+		<g id="NMOS2--lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none" />
+		</g>
+		<marker id="NMOS2--mrkr4-23" refX="3.6826923076923" orient="auto" markerUnits="strokeWidth" overflow="visible" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.50980392156863">
+			<use ns1:href="#NMOS2--lend4" transform="scale(1.9615384615385) " />
+		</marker>
+	</defs>
+	<g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(0,-1.2163E-07)">
+				
+				<g transform="translate(7.01929,-14.4)">
+					
+					<path d="M0 90 L10.53 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(4.02409,171) rotate(180)">
+					
+					<path d="M0 90 L4.02 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+				</g>
+				<g transform="translate(-82.9807,87.84) rotate(-90)">
+					
+					<path d="M0 90 L13.68 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(-85.9759,86.4) rotate(-90)">
+					
+					<path d="M0 90 L10.8 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(107.548,72) rotate(90)">
+					
+					<path d="M0 90 L3.6 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+				</g>
+				<g transform="translate(18.1107,176.4) rotate(180)">
+					
+					<path d="M5.52 90 L5.88 90 L11.09 90" style="marker-start:url(#NMOS2--mrkr4-23);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(107.548,86.9063) rotate(90)">
+				
+				<path d="M0 90 L3.09 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="gate" r="0.5" cx="36" cy="45" style="fill:none;stroke:none" /><circle class="pin" data-pin="drain" r="0.5" cx="53.46" cy="36" style="fill:none;stroke:none" /><circle class="pin" data-pin="source" r="0.5" cx="53.46" cy="54" style="fill:none;stroke:none" /></symbol><symbol id="PMOS" viewBox="36 36 14.1732 14.1732" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="PMOS" data-pins="[{&quot;name&quot;: &quot;gate&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 7.088, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;drain&quot;, &quot;x&quot;: 14.177, &quot;y&quot;: -0.004, &quot;dir&quot;: &quot;up&quot;}, {&quot;name&quot;: &quot;source&quot;, &quot;x&quot;: 14.177, &quot;y&quot;: 14.173, &quot;dir&quot;: &quot;down&quot;}]"><title>PMOS</title><defs id="PMOS--Markers">
+		<g id="PMOS--lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none" />
+		</g>
+		<marker id="PMOS--mrkr4-7" refX="3.6826923076923" orient="auto" markerUnits="strokeWidth" overflow="visible" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.50980392156863">
+			<use ns1:href="#PMOS--lend4" transform="scale(1.9615384615385) " />
+		</marker>
+	</defs>
+	<g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(5.66929,-11.3386)">
+				
+				<path d="M5.52 86.17 L5.88 86.17 L8.5 86.17" style="marker-start:url(#PMOS--mrkr4-7);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(2.67409,165.26) rotate(180)">
+				
+				<path d="M0 86.17 L2.67 86.17" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(-80.5039,84.4725) rotate(-90)">
+				
+				<path d="M0 86.17 L10.77 86.17" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-83.4991,83.3386) rotate(-90)">
+				
+				<path d="M0 86.17 L8.5 86.17" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(100.346,83.338) rotate(89.9996)">
+				
+				<path d="M0 86.17 L2.83 86.17" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(100.346,72) rotate(90)">
+				
+				<path d="M0 86.17 L2.83 86.17" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(14.1732,169.512) rotate(180)">
+				
+				<path d="M0 86.17 L8.5 86.17" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="gate" r="0.5" cx="36" cy="43.088" style="fill:none;stroke:none" /><circle class="pin" data-pin="drain" r="0.5" cx="50.177" cy="35.996" style="fill:none;stroke:none" /><circle class="pin" data-pin="source" r="0.5" cx="50.177" cy="50.173" style="fill:none;stroke:none" /></symbol><symbol id="NMOS3" viewBox="36 36 18 27" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="NMOS3" data-pins="[]"><title>NMOS3</title><defs id="NMOS3--Markers">
+		<g id="NMOS3--lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none" />
+		</g>
+		<marker id="NMOS3--mrkr4-10" refX="3.6826923076923" orient="auto" markerUnits="strokeWidth" overflow="visible" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.50980392156863">
+			<use ns1:href="#NMOS3--lend4" transform="scale(1.9615384615385) " />
+		</marker>
+	</defs>
+	<g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(7.33552,-21.3289)">
+				
+				<path d="M0 99 L10.66 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(17.4375,192.668) rotate(180)">
+				
+				<path d="M5.52 99 L5.88 99 L9.54 99" style="marker-start:url(#NMOS3--mrkr4-10);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(3.375,184.669) rotate(180)">
+				
+				<path d="M0 99 L3.37 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-91.6645,95.8007) rotate(-90)">
+				
+				<path d="M0 99 L20.26 99" style="stroke:#000000;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-95.0625,92.25) rotate(-90)">
+				
+				<path d="M0 99 L13.5 99" style="stroke:#000000;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(117,72) rotate(90)">
+				
+				<path d="M0 99 L5.67 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(117,94.7812) rotate(90)">
+				
+				<path d="M0 99 L4.22 99" style="stroke:#000000;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(18,192.668) rotate(180)">
+				
+				<path d="M0 99 L2.25 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="PMOS2" viewBox="36 36 17.5482 18" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="PMOS2" data-pins="[{&quot;name&quot;: &quot;gate&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 9.0, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;source&quot;, &quot;x&quot;: 17.46, &quot;y&quot;: 0.0, &quot;dir&quot;: &quot;up&quot;}, {&quot;name&quot;: &quot;drain&quot;, &quot;x&quot;: 17.46, &quot;y&quot;: 18.0, &quot;dir&quot;: &quot;down&quot;}]"><title>PMOS2</title><defs id="PMOS2--Markers">
+		<g id="PMOS2--lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none" />
+		</g>
+		<marker id="PMOS2--mrkr4-7" refX="3.6826923076923" orient="auto" markerUnits="strokeWidth" overflow="visible" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.50980392156863">
+			<use ns1:href="#PMOS2--lend4" transform="scale(1.9615384615385) " />
+		</marker>
+	</defs>
+	<g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(7.01929,-14.4)">
+				
+				<path d="M5.52 90 L5.88 90 L10.53 90" style="marker-start:url(#PMOS2--mrkr4-7);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(4.02409,171) rotate(180)">
+				
+				<path d="M0 90 L4.02 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(-82.9807,87.84) rotate(-90)">
+				
+				<path d="M0 90 L13.68 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-85.9759,86.4) rotate(-90)">
+				
+				<path d="M0 90 L10.8 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(107.548,86.3994) rotate(89.9996)">
+				
+				<path d="M0 90 L3.6 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(107.548,72) rotate(90)">
+				
+				<path d="M0 90 L3.6 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(17.5482,176.4) rotate(180)">
+				
+				<path d="M0 90 L10.53 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="gate" r="0.5" cx="36" cy="45" style="fill:none;stroke:none" /><circle class="pin" data-pin="source" r="0.5" cx="53.46" cy="36" style="fill:none;stroke:none" /><circle class="pin" data-pin="drain" r="0.5" cx="53.46" cy="54" style="fill:none;stroke:none" /></symbol><symbol id="NPN" viewBox="36 36 18.5625 27" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="NPN" data-pins="[{&quot;name&quot;: &quot;base&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 13.5, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;collector&quot;, &quot;x&quot;: 18.0, &quot;y&quot;: 0.0, &quot;dir&quot;: &quot;up&quot;}, {&quot;name&quot;: &quot;emitter&quot;, &quot;x&quot;: 18.0, &quot;y&quot;: 27.0, &quot;dir&quot;: &quot;down&quot;}]"><title>NPN</title><defs id="NPN--Markers">
+		<g id="NPN--lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none" />
+		</g>
+		<marker id="NPN--mrkr4-10" refX="3.6826923076923" orient="auto" markerUnits="strokeWidth" overflow="visible" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.50980392156863">
+			<use ns1:href="#NPN--lend4" transform="scale(1.9615384615385) " />
+		</marker>
+	</defs>
+	<g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(-37.5241,-6.42331) rotate(-26.5651)">
+				
+				<path d="M0 99 L12.58 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-24.8624,183.609) rotate(-153.983)">
+				
+				<path d="M5.52 99 L5.88 99 L13.14 99" style="marker-start:url(#NPN--mrkr4-10);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(6.75001,184.5) rotate(180)">
+				
+				<path d="M0 99 L6.75 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(-92.25,95.625) rotate(-90)">
+				
+				<path d="M0 99 L20.25 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(117,95.0625) rotate(90)">
+				
+				<path d="M0 99 L3.94 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(117,72) rotate(90)">
+				
+				<path d="M0 99 L4.5 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="base" r="0.5" cx="36" cy="49.5" style="fill:none;stroke:none" /><circle class="pin" data-pin="collector" r="0.5" cx="54" cy="36" style="fill:none;stroke:none" /><circle class="pin" data-pin="emitter" r="0.5" cx="54" cy="63" style="fill:none;stroke:none" /></symbol><symbol id="PNP" viewBox="36 36 18.0724 27" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="PNP" data-pins="[{&quot;name&quot;: &quot;base&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 13.5, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;collector&quot;, &quot;x&quot;: 18.0, &quot;y&quot;: 0.0, &quot;dir&quot;: &quot;up&quot;}, {&quot;name&quot;: &quot;emitter&quot;, &quot;x&quot;: 18.072, &quot;y&quot;: 27.0, &quot;dir&quot;: &quot;down&quot;}]"><title>PNP</title><defs id="PNP--Markers">
+		<g id="PNP--lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none" />
+		</g>
+		<marker id="PNP--mrkr4-7" refX="3.6826923076923" orient="auto" markerUnits="strokeWidth" overflow="visible" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.50980392156863">
+			<use ns1:href="#PNP--lend4" transform="scale(1.9615384615385) " />
+		</marker>
+	</defs>
+	<g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(-37.5242,-6.4233) rotate(-26.5651)">
+				
+				<path d="M5.52 99 L5.88 99 L12.58 99" style="marker-start:url(#PNP--mrkr4-7);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-25.9748,183.161) rotate(-153.582)">
+				
+				<path d="M0 99 L12.64 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(6.75,184.5) rotate(180)">
+				
+				<path d="M0 99 L6.75 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(-92.25,95.625) rotate(-90)">
+				
+				<path d="M0 99 L20.25 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(117.072,94.5) rotate(90)">
+				
+				<path d="M0 99 L4.5 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(117,72) rotate(90)">
+				
+				<path d="M0 99 L4.5 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="base" r="0.5" cx="36" cy="49.5" style="fill:none;stroke:none" /><circle class="pin" data-pin="collector" r="0.5" cx="54" cy="36" style="fill:none;stroke:none" /><circle class="pin" data-pin="emitter" r="0.5" cx="54.072" cy="63" style="fill:none;stroke:none" /></symbol><symbol id="TGate" viewBox="36 36 32.1607 23" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="TGate\" data-pins="[]"><title>TGate\</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(1.27898E-13,-2.75)">
+				
+				<g>
+					
+					<g transform="translate(-86,90.5) rotate(-90)">
+						
+						<path d="M0 95 L9 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+					</g>
+					<g transform="translate(13.5,185.5) rotate(180)">
+						
+						<path d="M0 95 L4.5 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+					</g>
+					<g transform="translate(-81.5,95) rotate(-90)">
+						
+						<path d="M0 95 L4.5 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+					</g>
+					<g transform="translate(-81.5,81.5) rotate(-90)">
+						
+						<path d="M0 95 L4.5 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+					</g>
+					<g transform="translate(101.75,81.5) rotate(90)">
+						
+						<path d="M0 95 L9 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+					</g>
+					<g transform="translate(6.75,181) rotate(180)">
+						
+						<path d="M0 95 L6.75 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+					</g>
+					<g transform="translate(-58.1751,14.3249) rotate(-45)">
+						
+						<path d="M0 95 L3.31 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+					</g>
+					<g transform="translate(-55.9251,150.925) rotate(-135)">
+						
+						<path d="M0 95 L3.18 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+					</g>
+				</g>
+				<g transform="translate(9,-13.5)">
+					
+					<g>
+						
+						<path d="M0 95 L4.5 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+					</g>
+				</g>
+			</g>
+			<g transform="translate(32.1607,-2.75) scale(-1,1)">
+				
+				<g transform="translate(9,-13.5)">
+					
+					<path d="M0 95 L4.5 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(-86,90.5) rotate(-90)">
+					
+					<path d="M0 95 L9 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(13.5,185.5) rotate(180)">
+					
+					<path d="M0 95 L4.5 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(-55.9251,25.5749) rotate(-45)">
+					
+					<path d="M0 95 L3.18 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(78.4251,21.0749) rotate(45)">
+					
+					<path d="M0 95 L3.18 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(-81.5,95) rotate(-90)">
+					
+					<path d="M0 95 L4.5 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(-81.5,81.5) rotate(-90)">
+					
+					<path d="M0 95 L4.5 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(101.75,81.5) rotate(90)">
+					
+					<path d="M0 95 L9 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(6.75,181) rotate(180)">
+					
+					<path d="M0 95 L6.75 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(13.5,-20.75)">
+				
+				<path d="M0 95 L5.16 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(18.6607,187.25) rotate(180)">
+				
+				<path d="M0 95 L5.16 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-78.9196,74.25) rotate(-90)">
+				
+				<path d="M0 95 L2.25 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(111.08,92.25) rotate(90)">
+				
+				<path d="M0 95 L2.75 95" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="Slices" viewBox="36 35.9997 217.969 63.7993" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Slices" data-pins="[]"><title>Slices</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(5.06249,-5.29931)">
+				
+				<rect x="0" y="77.2993" width="212.906" height="58.5" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(3.37499,-3.61181)">
+				
+				<rect x="0" y="77.2993" width="212.906" height="58.5" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(1.68749,-1.92431)">
+				
+				<rect x="0" y="77.2993" width="212.906" height="58.5" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g>
+				
+				<rect x="0" y="77.2993" width="212.906" height="58.5" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="Dflop" viewBox="36 36 29.25 27" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Dflop" data-pins="[]"><title>Dflop</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(2.25003,0)">
+				
+				<rect x="0" y="72" width="27" height="27" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(2.25003,0)">
+				
+				<path d="M0 90.56 L4.56 95.12 L0 99" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(19.125,-15.75)">
+				
+				
+				
+				
+				<rect x="0" y="91.125" width="6.75" height="7.875" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="4" y="96.86" style="fill:#000000;font-family:Calibri;font-size:0.499992em">Q</text>			</g>
+			<g transform="translate(0,-15.75)">
+				
+				
+				
+				
+			</g>
+</g></g></symbol><symbol id="LowPass" viewBox="36 36 20.25 18" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="LowPass" data-pins="[{&quot;name&quot;: &quot;in&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 9.0, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;out&quot;, &quot;x&quot;: 20.25, &quot;y&quot;: 9.0, &quot;dir&quot;: &quot;right&quot;}]"><title>LowPass</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<rect x="0" y="72" width="20.25" height="18" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(4.5,-5.25)">
+				
+				<path d="M0 84 L7.87 84 L11.75 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="in" r="0.5" cx="36" cy="45" style="fill:none;stroke:none" /><circle class="pin" data-pin="out" r="0.5" cx="56.25" cy="45" style="fill:none;stroke:none" /></symbol><symbol id="Mixer" viewBox="36 36 18 18" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Mixer" data-pins="[]"><title>Mixer</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<ellipse cx="9" cy="81" rx="9" ry="9" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(79.0036,138.276) rotate(135)">
+				
+				<path d="M0 90 L18 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(65.4281,10.3115) rotate(44.3097)">
+				
+				<path d="M0 90 L18 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="Amp" viewBox="36 36 18 18" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Amp" data-pins="[{&quot;name&quot;: &quot;out&quot;, &quot;x&quot;: 18.0, &quot;y&quot;: 9.0, &quot;dir&quot;: &quot;right&quot;}, {&quot;name&quot;: &quot;in&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 9.0, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;in_plus&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 5.4, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;in_minus&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 12.6, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;hf&quot;, &quot;x&quot;: 9.0, &quot;y&quot;: 4.5, &quot;dir&quot;: &quot;up&quot;}]"><title>Amp</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<path d="M0 72 L18 81 L0 90 L0 72 Z" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="out" r="0.5" cx="54" cy="45" style="fill:none;stroke:none" /><circle class="pin" data-pin="in" r="0.5" cx="36" cy="45" style="fill:none;stroke:none" /><circle class="pin" data-pin="in_plus" r="0.5" cx="36" cy="41.4" style="fill:none;stroke:none" /><circle class="pin" data-pin="in_minus" r="0.5" cx="36" cy="48.6" style="fill:none;stroke:none" /><circle class="pin" data-pin="hf" r="0.5" cx="45" cy="40.5" style="fill:none;stroke:none" /></symbol><symbol id="DiffAmp" viewBox="36 36 30.5 28.375" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="DiffAmp" data-pins="[{&quot;name&quot;: &quot;out&quot;, &quot;x&quot;: 30.499, &quot;y&quot;: 14.875, &quot;dir&quot;: &quot;right&quot;}, {&quot;name&quot;: &quot;in_plus&quot;, &quot;x&quot;: 5.746, &quot;y&quot;: 9.475, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;in_minus&quot;, &quot;x&quot;: 5.746, &quot;y&quot;: 20.275, &quot;dir&quot;: &quot;left&quot;}]"><title>DiffAmp</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(5.75,1.42109E-14)">
+				
+				<path d="M0 73.37 L24.75 86.87 L0 100.37 L0 73.37 Z" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(0,-8.125)">
+				
+				
+				
+				
+				<rect x="0" y="80.125" width="22.5" height="20.25" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="8.26" y="93.85" style="fill:#000000;font-family:Calibri;font-size:1.00001em">+</text>			</g>
+			<g transform="translate(0.125,-4.125)">
+				
+				
+				
+				
+				<rect x="0" y="80.125" width="22.5" height="20.25" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="8.26" y="93.85" style="fill:#000000;font-family:Calibri;font-size:1.00001em">_</text>			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="out" r="0.5" cx="66.499" cy="50.875" style="fill:none;stroke:none" /><circle class="pin" data-pin="in_plus" r="0.5" cx="41.746" cy="45.475" style="fill:none;stroke:none" /><circle class="pin" data-pin="in_minus" r="0.5" cx="41.746" cy="56.275" style="fill:none;stroke:none" /></symbol><symbol id="INverter" viewBox="36 36 20.5313 18" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="INverter" data-pins="[]"><title>INverter</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<g>
+					
+					<path d="M0 72 L18 81 L0 90 L0 72 Z" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(17.7188,-7.59376)">
+				
+				<ellipse cx="1.40624" cy="88.5938" rx="1.40624" ry="1.40624" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="VGA" viewBox="36 36 22.5 20.25" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="VGA" data-pins="[]"><title>VGA</title><defs id="VGA--Markers">
+		<g id="VGA--lend2">
+			<path d="M 1 1 L 0 0 L 1 -1 L 1 1 " style="stroke:none" />
+		</g>
+		<marker id="VGA--mrkr2-10" refX="-2.6826923076923" orient="auto" markerUnits="strokeWidth" overflow="visible" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.37275985663082">
+			<use ns1:href="#VGA--lend2" transform="scale(-2.6826923076923,-2.6826923076923) " />
+		</marker>
+	</defs>
+	<g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(4.5,-2.25)">
+				
+				<g>
+					
+					<path d="M0 74.25 L18 83.25 L0 92.25 L0 74.25 Z" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(-65.2306,27.0194) rotate(-45)">
+				
+				<path d="M0 92.25 L24.62 92.25" style="marker-end:url(#VGA--mrkr2-10);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="Comp" viewBox="36 35.9996 31.5 29.1094" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Comp" data-pins="[]"><title>Comp</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(2.39062,0)">
+				
+				<g transform="translate(-7.23897E-06,0.192771)">
+					
+					<path d="M0 72 L29.11 86.55 L0 101.11 L0 72 Z" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(0,-16.7344)">
+				
+				
+				
+				
+				<rect x="0" y="96.2879" width="13.5" height="4.82143" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="4" y="102.3" style="fill:#000000;font-family:Calibri;font-size:1.00001em">+</text>			</g>
+			<g transform="translate(1.125,-3.23438)">
+				
+				
+				
+				
+				<rect x="0" y="91.2969" width="10.5625" height="9.8125" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="4" y="99.8" style="fill:#000000;font-family:Calibri;font-size:1.00001em">-</text>			</g>
+		</g>
+	</g>
+</symbol><symbol id="ADC" viewBox="36 36 14.1732 11.3386" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="ADC" data-pins="[]"><title>ADC</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<path d="M2.83 72 L14.17 72 L14.17 83.34 L2.83 83.34 L0 77.67 L2.83 72 Z" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+		</g>
+	</g>
+</symbol><symbol id="ADC2" viewBox="36 36 20.25 18" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="ADC2" data-pins="[]"><title>ADC2</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(2.25,0)">
+				
+				<rect x="0" y="72" width="18" height="18" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-43.3896,153.64) rotate(-135)">
+				
+				<path d="M0 90 L25.46 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-3.19744E-14,-0.5)">
+				
+				
+				
+				
+				<rect x="0" y="81.1818" width="10.594" height="8.81816" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="4" y="87.99" style="fill:#000000;font-family:Times New Roman;font-size:0.666664em">A</text>			</g>
+			<g transform="translate(8.125,-8.25)">
+				
+				
+				
+				
+				<rect x="0" y="81.1818" width="10.594" height="8.81816" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="4" y="87.99" style="fill:#000000;font-family:Times New Roman;font-size:0.666664em">D</text>			</g>
+		</g>
+	</g>
+</symbol><symbol id="AND" viewBox="36 36 22.5 18.015" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="AND" data-pins="[]"><title>AND</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<path d="M11.25 90.01 A10.809 9.0075 -180 1 0 11.25 72.01 L0 72.01 L0 90.01 L11.25 90.01 Z" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+		</g>
+	</g>
+</symbol><symbol id="OR" viewBox="36 36 22.5 18" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="OR" data-pins="[]"><title>OR</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<path d="M22.5 81 A13.9522 6.56015 -147.4 0 0 5.63 72 L0 72 A72.2559 32.5711 179.2 0 1 0 90 L5.63 90 A17.0875 10.0198        -23.4 0 0 22.5 81 Z" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+		</g>
+	</g>
+</symbol><symbol id="Summation" viewBox="36 36 11.1797 9" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Summation" data-pins="[]"><title>Summation</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(1.08984,0)">
+				
+				<ellipse cx="4.5" cy="76.5" rx="4.5" ry="4.5" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(0,-1.08398)">
+				
+				
+				
+				
+				<rect x="0" y="74.168" width="11.1797" height="6.83203" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="4" y="79.98" style="fill:#000000;font-family:Calibri;font-size:0.666664em">Σ</text>			</g>
+		</g>
+	</g>
+</symbol><symbol id="LNTA" viewBox="36 36 9 11.25" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="LNTA" data-pins="[]"><title>LNTA</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<path d="M0 83.25 L0 72 L9 74.32 L9 81.07 L0 83.25 Z" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+		</g>
+	</g>
+</symbol><symbol id="Phase_Shift" viewBox="36 36 18 9" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Phase Shift" data-pins="[]"><title>Phase Shift</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(4.5,0)">
+				
+				<g>
+					
+					<rect x="0" y="72" width="9" height="9" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g>
+				
+				
+				
+				
+				<rect x="0" y="72" width="18" height="9" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="7.56" y="78.3" style="fill:#000000;font-family:Times New Roman;font-size:0.499992em">θ</text>			</g>
+		</g>
+	</g>
+</symbol><symbol id="dP" viewBox="36 36 17.2191 9.33388" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="dP" data-pins="[]"><title>dP</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(4.10953,-0.333882)">
+				
+				<rect x="0" y="72.3339" width="9" height="9" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g>
+				
+				
+				
+				
+				<rect x="0" y="72" width="17.2191" height="9.33388" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="5.32" y="78.47" style="fill:#000000;font-family:Calibri;font-size:0.499992em">Δθ</text>			</g>
+		</g>
+	</g>
+</symbol><symbol id="dt" viewBox="36 36 13.8359 9.9375" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="dt" data-pins="[]"><title>dt</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(2.625,-7.10543E-14)">
+				
+				<rect x="0" y="72.9375" width="9" height="9" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(2.39808E-14,-2.4375)">
+				
+				
+				
+				
+				<rect x="0" y="74.4375" width="13.8359" height="7.5" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="4.06" y="81.79" style="fill:#000000;font-family:Calibri;font-size:0.499992em">Δτ</text>			</g>
+		</g>
+	</g>
+</symbol><symbol id="jump" viewBox="36 36 3.4399 13.5" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="jump" data-pins="[]"><title>jump</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<path d="M3.44 85.5 L3.44 81.7 A3.4399 3.42682 0 0 1 0 78.28 A3.4399 3.32318 0 0 1 3.44 74.95 L3.44 72" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="squarewave" viewBox="36 36 132.821 13.5" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="squarewave" data-pins="[]"><title>squarewave</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<path d="M0 72 L34.12 72 L34.12 85.5 L51.27 85.5 L68.43 85.5 L68.43 72 L102.83 72 L102.83 85.5 L119.83 85.5 L132.82         85.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="SmallSine" viewBox="36 36 8.4766 5.6698" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="SmallSine" data-pins="[]"><title>SmallSine</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<path d="M0 74.82 C0.85 73.22 1.57 70.94 2.86 72.5 C3.34 73.09 3.9 74.2 4.91 76.1 C5.18 76.59 5.47 77.13 5.77 77.42 C7.02        78.63 8.31 75.17 8.48 74.82" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+		</g>
+	</g>
+</symbol><symbol id="dotdot" viewBox="36 36 20.1743 3.7987" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="dotdot" data-pins="[]"><title>dotdot</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<ellipse cx="1.86799" cy="73.8994" rx="1.86799" ry="1.89935" style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(8.21915,1.42109E-14)">
+				
+				<ellipse cx="1.86799" cy="73.8994" rx="1.86799" ry="1.89935" style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(16.4383,1.42109E-14)">
+				
+				<ellipse cx="1.86799" cy="73.8994" rx="1.86799" ry="1.89935" style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="Coupler" viewBox="36 36 18 27.005" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Coupler" data-pins="[]"><title>Coupler</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(15.75,186.758) rotate(180)">
+				
+				<path d="M0 87.76 A6.5105 6.26616 19.11 0 1 6.75 93.38 A5.89002 3.82429 -143.38 0 0 13.5 99.01" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(2.24999,186.758) rotate(180)">
+				
+				<path d="M0 99.01 L2.25 99.01" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(18,198.008) rotate(180)">
+				
+				<path d="M0 99.01 L2.25 99.01" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(2.24999,-15.7517) scale(-1,1)">
+				
+				<path d="M0 99.01 L2.25 99.01" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(18,-27.0027) scale(-1,1)">
+				
+				<path d="M0 99.01 L2.25 99.01" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(15.75,-15.7517) scale(-1,1)">
+				
+				<path d="M-0 87.75 A6.51061 6.267 19.18 0 1 6.75 93.38 A5.89033 3.82466 -143.37 0 0 13.5 99.01" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="photon" viewBox="36 36 16.225 2.40952" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="photon" data-pins="[]"><title>photon</title><defs id="photon--Markers">
+		<g id="photon--lend2">
+			<path d="M 1 1 L 0 0 L 1 -1 L 1 1 " style="stroke:none" />
+		</g>
+		<marker id="photon--mrkr2-6" refX="-2.4423076923077" orient="auto" markerUnits="strokeWidth" overflow="visible" style="fill:#ee0000;fill-opacity:1;stroke:#ee0000;stroke-opacity:1;stroke-width:0.37275985663082">
+			<use ns1:href="#photon--lend2" transform="scale(-2.6826923076923,-2.6826923076923) " />
+		</marker>
+	</defs>
+	<g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<path d="M0.14 72.13 C3.31 71.46 5.12 73.5 7.26 74.16 C8.8 74.63 10.5 74.39 12.36 73.92 L12.7 73.82" style="marker-end:url(#photon--mrkr2-6);stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+		</g>
+	</g>
+</symbol><symbol id="MZI" viewBox="36 36 114.75 33.755" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="MZI" data-pins="[{&quot;name&quot;: &quot;phase&quot;, &quot;x&quot;: 57.6, &quot;y&quot;: -0.013, &quot;dir&quot;: &quot;up&quot;}]"><title>MZI</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(69.748,184.507) rotate(-179.999)">
+				
+				<path d="M0 105.76 L22.5 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(87.75,-4.26326E-14)">
+				
+				<g transform="translate(20.25,200.258) rotate(180)">
+					
+					<path d="M-0 94.51 A6.5105 6.26616 19.11 0 1 6.75 100.13 A5.89002 3.82429 -143.38 0 0 13.5 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(6.74999,200.258) rotate(180)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(27,211.508) rotate(180)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(6.74999,-15.7517) scale(-1,1)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(26.9878,-27.0035) rotate(-0.00659113) scale(-1,1)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(20.25,-15.7517) scale(-1,1)">
+					
+					<path d="M0 94.5 A6.51061 6.267 19.18 0 1 6.75 100.13 A5.89033 3.82466 -143.37 0 0 13.5 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(92.25,184.505) rotate(180)">
+				
+				<g transform="translate(20.25,200.258) rotate(180)">
+					
+					<path d="M-0 94.51 A6.5105 6.26616 19.11 0 1 6.75 100.13 A5.89002 3.82429 -143.38 0 0 13.5 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(6.74999,200.258) rotate(180)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(27,211.508) rotate(180)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(6.74999,-15.7517) scale(-1,1)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(26.9878,-27.0035) rotate(-0.00659113) scale(-1,1)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(20.25,-15.7517) scale(-1,1)">
+					
+					<path d="M0 94.5 A6.51061 6.267 19.18 0 1 6.75 100.13 A5.89033 3.82466 -143.37 0 0 13.5 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(22.5,-4.26326E-14)">
+				
+				<g transform="translate(20.25,200.258) rotate(180)">
+					
+					<path d="M-0 94.51 A6.5105 6.26616 19.11 0 1 6.75 100.13 A5.89002 3.82429 -143.38 0 0 13.5 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(6.74999,200.258) rotate(180)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(27,211.508) rotate(180)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(6.74999,-15.7517) scale(-1,1)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(26.9878,-27.0035) rotate(-0.00659113) scale(-1,1)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(20.25,-15.7517) scale(-1,1)">
+					
+					<path d="M0 94.5 A6.51061 6.267 19.18 0 1 6.75 100.13 A5.89033 3.82466 -143.37 0 0 13.5 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(50.0625,-20.255)">
+				
+				
+				
+				
+				<rect x="0" y="92.255" width="15.1875" height="13.5" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				<text x="4.13" y="102.61" style="fill:#000000;font-family:Times New Roman;font-size:1.00001em">φ</text>			</g>
+			<g transform="translate(49.503,-0.00232945) rotate(0.00164778)">
+				
+				<path d="M0 105.76 L18 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(27,184.505) rotate(180)">
+				
+				<g transform="translate(20.25,200.258) rotate(180)">
+					
+					<path d="M-0 94.51 A6.5105 6.26616 19.11 0 1 6.75 100.13 A5.89002 3.82429 -143.38 0 0 13.5 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(6.74999,200.258) rotate(180)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(27,211.508) rotate(180)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(6.74999,-15.7517) scale(-1,1)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(26.9878,-27.0035) rotate(-0.00659113) scale(-1,1)">
+					
+					<path d="M0 105.76 L6.75 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(20.25,-15.7517) scale(-1,1)">
+					
+					<path d="M0 94.5 A6.51061 6.267 19.18 0 1 6.75 100.13 A5.89033 3.82466 -143.37 0 0 13.5 105.76" style="stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="phase" r="0.5" cx="93.6" cy="35.987" style="fill:none;stroke:none" /></symbol><symbol id="Laser" viewBox="36 36 36 31.5" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Laser" data-pins="[]"><title>Laser</title><g>
+		
+		
+		<g transform="translate(72,-36) scale(-1,1)">
+			
+			<g>
+				
+				<path d="M0 103.5 A1713.02 1713.02 6.51 0 1 36 103.5 L18 72 L0 103.5 Z" style="fill:#ffc000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(14.5547,-7.75316)">
+				
+				<ellipse cx="3.44531" cy="100.055" rx="3.44531" ry="3.44531" style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(121.5,83.3015) rotate(90)">
+				
+				<path d="M0 103.5 L17.95 103.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(6.42857,-11.25)">
+				
+				<path d="M0 103.5 L20.57 103.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(84.8474,12.7263) rotate(45)">
+				
+				<path d="M0 103.5 L18 103.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(97.2771,158.862) rotate(135)">
+				
+				<path d="M0 103.5 L17.98 103.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(115.893,125.682) rotate(112.509)">
+				
+				<path d="M0 103.5 L13.28 103.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(110.149,44.9311) rotate(66.4705)">
+				
+				<path d="M0 103.5 L13.29 103.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-15.608,190.444) rotate(-157.424)">
+				
+				<path d="M0 103.5 L13.29 103.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(66.3435,183.639) rotate(155.789)">
+				
+				<path d="M0 103.5 L13.27 103.5" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+</symbol><symbol id="Master_166" viewBox="36 36 15.1875 13.5" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Master.166" data-pins="[]"><title>Master.166</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			
+			
+			
+			<rect x="0" y="72" width="15.1875" height="13.5" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			<text x="4.13" y="82.35" style="fill:#000000;font-family:Times New Roman;font-size:1.00001em">φ</text>		</g>
+	</g>
+</symbol><symbol id="DiffAmpM" viewBox="36 36 30.5 28.375" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="DiffAmpM" data-pins="[{&quot;name&quot;: &quot;out&quot;, &quot;x&quot;: 30.499, &quot;y&quot;: 14.875, &quot;dir&quot;: &quot;right&quot;}, {&quot;name&quot;: &quot;in_plus&quot;, &quot;x&quot;: 5.746, &quot;y&quot;: 20.275, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;in_minus&quot;, &quot;x&quot;: 5.746, &quot;y&quot;: 9.475, &quot;dir&quot;: &quot;left&quot;}]"><title>DiffAmpM</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(5.75,1.42109E-14)">
+				
+				<path d="M0 73.37 L24.75 86.87 L0 100.37 L0 73.37 Z" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(0,2.675)">
+				
+				
+				
+				
+				<rect x="0" y="80.125" width="22.5" height="20.25" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="8.26" y="93.85" style="fill:#000000;font-family:Calibri;font-size:1.00001em">+</text>			</g>
+			<g transform="translate(0.125,-14.925)">
+				
+				
+				
+				
+				<rect x="0" y="80.125" width="22.5" height="20.25" style="fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75" visibility="hidden" />
+				<text x="8.26" y="93.85" style="fill:#000000;font-family:Calibri;font-size:1.00001em">_</text>			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="out" r="0.5" cx="66.499" cy="50.875" style="fill:none;stroke:none" /><circle class="pin" data-pin="in_plus" r="0.5" cx="41.746" cy="56.275" style="fill:none;stroke:none" /><circle class="pin" data-pin="in_minus" r="0.5" cx="41.746" cy="45.475" style="fill:none;stroke:none" /></symbol><symbol id="Pad" viewBox="36 36 10.8 10.8" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Pad" data-pins="[{&quot;name&quot;: &quot;1&quot;, &quot;x&quot;: 5.4, &quot;y&quot;: 0.0, &quot;dir&quot;: &quot;up&quot;}]"><title>Pad</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(0,-1.18623E-07)">
+				
+				<rect x="0" y="72" width="10.8" height="10.8" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-58.5484,24.2516) rotate(-45)">
+				
+				<path d="M0 82.8 L15.27 82.8" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(58.5484,13.4516) rotate(45)">
+				
+				<path d="M0 82.8 L15.27 82.8" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="1" r="0.5" cx="41.4" cy="36" style="fill:none;stroke:none" /></symbol><symbol id="PadThru" viewBox="36 36 10.8 10.8" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="PadThru" data-pins="[{&quot;name&quot;: &quot;left&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 5.4, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;right&quot;, &quot;x&quot;: 10.8, &quot;y&quot;: 5.4, &quot;dir&quot;: &quot;right&quot;}]"><title>PadThru</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(0,-1.18623E-07)">
+				
+				<rect x="0" y="72" width="10.8" height="10.8" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-58.5484,24.2516) rotate(-45)">
+				
+				<path d="M0 82.8 L15.27 82.8" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(58.5484,13.4516) rotate(45)">
+				
+				<path d="M0 82.8 L15.27 82.8" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="left" r="0.5" cx="36" cy="41.4" style="fill:none;stroke:none" /><circle class="pin" data-pin="right" r="0.5" cx="46.8" cy="41.4" style="fill:none;stroke:none" /></symbol><symbol id="Block" viewBox="36 36 21.6 12.96" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Block" data-pins="[{&quot;name&quot;: &quot;left&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 6.48, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;right&quot;, &quot;x&quot;: 21.6, &quot;y&quot;: 6.48, &quot;dir&quot;: &quot;right&quot;}, {&quot;name&quot;: &quot;top&quot;, &quot;x&quot;: 10.8, &quot;y&quot;: 0.0, &quot;dir&quot;: &quot;up&quot;}, {&quot;name&quot;: &quot;bottom&quot;, &quot;x&quot;: 10.8, &quot;y&quot;: 12.96, &quot;dir&quot;: &quot;down&quot;}]"><title>Block</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<rect x="0" y="72" width="21.6" height="12.96" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+		</g>
+	</g>
+<circle class="pin" data-pin="left" r="0.5" cx="36" cy="42.48" style="fill:none;stroke:none" /><circle class="pin" data-pin="right" r="0.5" cx="57.6" cy="42.48" style="fill:none;stroke:none" /><circle class="pin" data-pin="top" r="0.5" cx="46.8" cy="36" style="fill:none;stroke:none" /><circle class="pin" data-pin="bottom" r="0.5" cx="46.8" cy="48.96" style="fill:none;stroke:none" /></symbol><symbol id="SwitchOpen" viewBox="36 36 18 9.7056" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="SwitchOpen" data-pins="[{&quot;name&quot;: &quot;1&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 9.0, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;2&quot;, &quot;x&quot;: 18.0, &quot;y&quot;: 9.0, &quot;dir&quot;: &quot;right&quot;}]"><title>SwitchOpen</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(0,-0.7056)">
+				
+				<path d="M0 81.71 L3.02 81.71" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(15.7536,-0.7056)">
+				
+				<path d="M0 81.71 L2.25 81.71" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(3.0168,1.42109E-14)">
+				
+				<ellipse cx="0.7056" cy="81" rx="0.7056" ry="0.7056" style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(14.3424,1.42109E-14)">
+				
+				<ellipse cx="0.7056" cy="81" rx="0.7056" ry="0.7056" style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-49.0812,18.6495) rotate(-40.2607)">
+				
+				<path d="M0 81.71 L13.93 81.71" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="1" r="0.5" cx="36" cy="45" style="fill:none;stroke:none" /><circle class="pin" data-pin="2" r="0.5" cx="54" cy="45" style="fill:none;stroke:none" /></symbol><symbol id="SwitchClosed" viewBox="36 36 18 1.4112" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="SwitchClosed" data-pins="[{&quot;name&quot;: &quot;1&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 0.706, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;2&quot;, &quot;x&quot;: 18.0, &quot;y&quot;: 0.706, &quot;dir&quot;: &quot;right&quot;}]"><title>SwitchClosed</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(0,-0.7056)">
+				
+				<path d="M0 73.41 L3.02 73.41" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(15.7536,-0.7056)">
+				
+				<path d="M0 73.41 L2.25 73.41" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(3.0168,0)">
+				
+				<ellipse cx="0.7056" cy="72.7056" rx="0.7056" ry="0.7056" style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(14.3424,0)">
+				
+				<ellipse cx="0.7056" cy="72.7056" rx="0.7056" ry="0.7056" style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-0.842365,-0.563542) rotate(-3.565)">
+				
+				<path d="M0 73.41 L11.35 73.41" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="1" r="0.5" cx="36" cy="36.706" style="fill:none;stroke:none" /><circle class="pin" data-pin="2" r="0.5" cx="54" cy="36.706" style="fill:none;stroke:none" /></symbol><symbol id="VDCsym" viewBox="36 36 14.4 14.4" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="VDCsym" data-pins="[{&quot;name&quot;: &quot;plus&quot;, &quot;x&quot;: 7.2, &quot;y&quot;: 0.0, &quot;dir&quot;: &quot;up&quot;}, {&quot;name&quot;: &quot;minus&quot;, &quot;x&quot;: 7.2, &quot;y&quot;: 14.4, &quot;dir&quot;: &quot;down&quot;}]"><title>VDCsym</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<ellipse cx="7.2" cy="79.2" rx="7.2" ry="7.2" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(5.76,-10.8)">
+				
+				<path d="M0 86.4 L2.88 86.4" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(-79.2,77.04) rotate(-90)">
+				
+				<path d="M0 86.4 L2.88 86.4" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(5.76,-3.6)">
+				
+				<path d="M0 86.4 L2.88 86.4" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="plus" r="0.5" cx="43.2" cy="36" style="fill:none;stroke:none" /><circle class="pin" data-pin="minus" r="0.5" cx="43.2" cy="50.4" style="fill:none;stroke:none" /></symbol><symbol id="VACsym" viewBox="36 36 14.4 14.4" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="VACsym" data-pins="[{&quot;name&quot;: &quot;plus&quot;, &quot;x&quot;: 7.2, &quot;y&quot;: 0.0, &quot;dir&quot;: &quot;up&quot;}, {&quot;name&quot;: &quot;minus&quot;, &quot;x&quot;: 7.2, &quot;y&quot;: 14.4, &quot;dir&quot;: &quot;down&quot;}]"><title>VACsym</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<ellipse cx="7.2" cy="79.2" rx="7.2" ry="7.2" style="fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(2.88,-5.04)">
+				
+				<path d="M0 84.24 L0.36 83.68 L0.72 83.16 L1.08 82.71 L1.44 82.37 L1.8 82.15 L2.16 82.08 L2.52 82.15 L2.88 82.37         L3.24 82.71 L3.6 83.16 L3.96 83.68 L4.32 84.24 L4.68 84.8 L5.04 85.32 L5.4 85.77 L5.76 86.11 L6.12 86.33         L6.48 86.4 L6.84 86.33 L7.2 86.11 L7.56 85.77 L7.92 85.32 L8.28 84.8 L8.64 84.24" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="plus" r="0.5" cx="43.2" cy="36" style="fill:none;stroke:none" /><circle class="pin" data-pin="minus" r="0.5" cx="43.2" cy="50.4" style="fill:none;stroke:none" /></symbol><symbol id="Inv" viewBox="36 36 22.32 30.24" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Inv" data-pins="[{&quot;name&quot;: &quot;in&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 15.12, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;out&quot;, &quot;x&quot;: 22.32, &quot;y&quot;: 15.12, &quot;dir&quot;: &quot;right&quot;}, {&quot;name&quot;: &quot;vdd&quot;, &quot;x&quot;: 7.2, &quot;y&quot;: 0.0, &quot;dir&quot;: &quot;up&quot;}, {&quot;name&quot;: &quot;vss&quot;, &quot;x&quot;: 7.2, &quot;y&quot;: 30.24, &quot;dir&quot;: &quot;down&quot;}]"><title>Inv</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(0,-4.32)">
+				
+				<path d="M0 102.24 L0 80.64 L18.72 91.44 L0 102.24 Z" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-95.04,80.4738) rotate(-90)">
+				
+				<path d="M0 102.24 L8.47 102.24" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(109.44,93.7662) rotate(90)">
+				
+				<path d="M0 102.24 L8.47 102.24" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(18.72,-13.32)">
+				
+				<ellipse cx="1.8" cy="100.44" rx="1.8" ry="1.8" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="in" r="0.5" cx="36" cy="51.12" style="fill:none;stroke:none" /><circle class="pin" data-pin="out" r="0.5" cx="58.32" cy="51.12" style="fill:none;stroke:none" /><circle class="pin" data-pin="vdd" r="0.5" cx="43.2" cy="36" style="fill:none;stroke:none" /><circle class="pin" data-pin="vss" r="0.5" cx="43.2" cy="66.24" style="fill:none;stroke:none" /></symbol><symbol id="Buf" viewBox="36 36 18.72 30.24" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="Buf" data-pins="[{&quot;name&quot;: &quot;in&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 15.12, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;out&quot;, &quot;x&quot;: 18.72, &quot;y&quot;: 15.12, &quot;dir&quot;: &quot;right&quot;}, {&quot;name&quot;: &quot;vdd&quot;, &quot;x&quot;: 7.2, &quot;y&quot;: 0.0, &quot;dir&quot;: &quot;up&quot;}, {&quot;name&quot;: &quot;vss&quot;, &quot;x&quot;: 7.2, &quot;y&quot;: 30.24, &quot;dir&quot;: &quot;down&quot;}]"><title>Buf</title><g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g transform="translate(0,-4.32)">
+				
+				<path d="M0 102.24 L0 80.64 L18.72 91.44 L0 102.24 Z" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+			</g>
+			<g transform="translate(-95.04,80.4738) rotate(-90)">
+				
+				<path d="M0 102.24 L8.47 102.24" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+			<g transform="translate(109.44,93.7662) rotate(90)">
+				
+				<path d="M0 102.24 L8.47 102.24" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="in" r="0.5" cx="36" cy="51.12" style="fill:none;stroke:none" /><circle class="pin" data-pin="out" r="0.5" cx="54.72" cy="51.12" style="fill:none;stroke:none" /><circle class="pin" data-pin="vdd" r="0.5" cx="43.2" cy="36" style="fill:none;stroke:none" /><circle class="pin" data-pin="vss" r="0.5" cx="43.2" cy="66.24" style="fill:none;stroke:none" /></symbol><symbol id="NMOS4" viewBox="36 36 21.6 18" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="NMOS4" data-pins="[{&quot;name&quot;: &quot;gate&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 9.0, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;drain&quot;, &quot;x&quot;: 17.46, &quot;y&quot;: 0.0, &quot;dir&quot;: &quot;up&quot;}, {&quot;name&quot;: &quot;source&quot;, &quot;x&quot;: 17.46, &quot;y&quot;: 18.0, &quot;dir&quot;: &quot;down&quot;}, {&quot;name&quot;: &quot;body&quot;, &quot;x&quot;: 21.6, &quot;y&quot;: 9.0, &quot;dir&quot;: &quot;right&quot;}]"><title>NMOS4</title><defs id="NMOS4--Markers">
+		<g id="NMOS4--lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none" />
+		</g>
+		<marker id="NMOS4--mrkr4-24" refX="3.6826923076923" orient="auto" markerUnits="strokeWidth" overflow="visible" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.50980392156863">
+			<use ns1:href="#NMOS4--lend4" transform="scale(1.9615384615385) " />
+		</marker>
+	</defs>
+	<g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<g transform="translate(8.69305E-14,-1.2163E-07)">
+					
+					<g transform="translate(7.01929,-14.4)">
+						
+						<path d="M0 90 L10.53 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+					</g>
+					<g transform="translate(4.02409,171) rotate(180)">
+						
+						<path d="M0 90 L4.02 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+					</g>
+					<g transform="translate(-82.9807,87.84) rotate(-90)">
+						
+						<path d="M0 90 L13.68 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+					</g>
+					<g transform="translate(-85.9759,86.4) rotate(-90)">
+						
+						<path d="M0 90 L10.8 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+					</g>
+					<g transform="translate(107.548,72) rotate(90)">
+						
+						<path d="M0 90 L3.6 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+					</g>
+					<g transform="translate(18.1107,176.4) rotate(180)">
+						
+						<path d="M5.52 90 L5.88 90 L11.09 90" style="marker-start:url(#NMOS4--mrkr4-24);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+					</g>
+				</g>
+				<g transform="translate(107.548,86.9063) rotate(90)">
+					
+					<path d="M0 90 L3.09 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+				</g>
+			</g>
+			<g transform="translate(7.01929,-9)">
+				
+				<path d="M0 90 L14.58 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="gate" r="0.5" cx="36" cy="45" style="fill:none;stroke:none" /><circle class="pin" data-pin="drain" r="0.5" cx="53.46" cy="36" style="fill:none;stroke:none" /><circle class="pin" data-pin="source" r="0.5" cx="53.46" cy="54" style="fill:none;stroke:none" /><circle class="pin" data-pin="body" r="0.5" cx="57.6" cy="45" style="fill:none;stroke:none" /></symbol><symbol id="PMOS4" viewBox="36 36 21.6 18" style="fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3;overflow:visible" data-visio-master="PMOS4" data-pins="[{&quot;name&quot;: &quot;gate&quot;, &quot;x&quot;: 0.0, &quot;y&quot;: 9.0, &quot;dir&quot;: &quot;left&quot;}, {&quot;name&quot;: &quot;source&quot;, &quot;x&quot;: 17.46, &quot;y&quot;: 0.0, &quot;dir&quot;: &quot;up&quot;}, {&quot;name&quot;: &quot;drain&quot;, &quot;x&quot;: 17.46, &quot;y&quot;: 18.0, &quot;dir&quot;: &quot;down&quot;}, {&quot;name&quot;: &quot;body&quot;, &quot;x&quot;: 21.6, &quot;y&quot;: 9.0, &quot;dir&quot;: &quot;right&quot;}]"><title>PMOS4</title><defs id="PMOS4--Markers">
+		<g id="PMOS4--lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none" />
+		</g>
+		<marker id="PMOS4--mrkr4-8" refX="3.6826923076923" orient="auto" markerUnits="strokeWidth" overflow="visible" style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.50980392156863">
+			<use ns1:href="#PMOS4--lend4" transform="scale(1.9615384615385) " />
+		</marker>
+	</defs>
+	<g>
+		
+		
+		<g transform="translate(36,-36)">
+			
+			<g>
+				
+				<g transform="translate(7.01929,-14.4)">
+					
+					<path d="M5.52 90 L5.88 90 L10.53 90" style="marker-start:url(#PMOS4--mrkr4-8);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(4.02409,171) rotate(180)">
+					
+					<path d="M0 90 L4.02 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+				</g>
+				<g transform="translate(-82.9807,87.84) rotate(-90)">
+					
+					<path d="M0 90 L13.68 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(-85.9759,86.4) rotate(-90)">
+					
+					<path d="M0 90 L10.8 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+				<g transform="translate(107.548,86.3994) rotate(89.9996)">
+					
+					<path d="M0 90 L3.6 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+				</g>
+				<g transform="translate(107.548,72) rotate(90)">
+					
+					<path d="M0 90 L3.6 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+				</g>
+				<g transform="translate(17.5482,176.4) rotate(180)">
+					
+					<path d="M0 90 L10.53 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4976" />
+				</g>
+			</g>
+			<g transform="translate(7.01929,-9)">
+				
+				<path d="M0 90 L14.58 90" style="stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.998899" />
+			</g>
+		</g>
+	</g>
+<circle class="pin" data-pin="gate" r="0.5" cx="36" cy="45" style="fill:none;stroke:none" /><circle class="pin" data-pin="source" r="0.5" cx="53.46" cy="36" style="fill:none;stroke:none" /><circle class="pin" data-pin="drain" r="0.5" cx="53.46" cy="54" style="fill:none;stroke:none" /><circle class="pin" data-pin="body" r="0.5" cx="57.6" cy="45" style="fill:none;stroke:none" /></symbol></defs></svg>

@@ -1,0 +1,1297 @@
+[
+    {
+        "name":  "GND2",
+        "width":  0.125,
+        "height":  0.14583336388824639,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  1,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               1
+                                           ],
+                         "x":  0.0625000130949625,
+                         "y":  0.14583336388824339,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "GND",
+        "width":  0.1249999968629134,
+        "height":  0.1243848523230877,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  5,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               1
+                                           ],
+                         "x":  0.06249996235496047,
+                         "y":  0.1243848523230877,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  0,
+                         "y":  0.062500180168582276,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  0.1249999968629134,
+                         "y":  0.062500180168582276,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               4
+                                           ],
+                         "x":  0.046874962747098133,
+                         "y":  0,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               4
+                                           ],
+                         "x":  0.078124961962826367,
+                         "y":  0,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "VDD",
+        "width":  0.18749999312253959,
+        "height":  0.168319359218394,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  3,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               1
+                                           ],
+                         "x":  0.093843531781118941,
+                         "y":  -1.7068148433739369E-10,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  0.18749999312253771,
+                         "y":  0.168319359218394,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  -7.9910652217709035E-09,
+                         "y":  0.1211332217771965,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "res",
+        "width":  0.249999956651169,
+        "height":  0.1249999968629122,
+        "is_group":  false,
+        "pin_method":  "top_level_connection_pts",
+        "pin_count":  2,
+        "pins":  [
+                     {
+                         "subshape_id":  null,
+                         "x":  -2.7755576987667268E-16,
+                         "y":  0.062499786214682711,
+                         "dirx":  3.7338584114003238E-06,
+                         "diry":  -0.99999999999302913
+                     },
+                     {
+                         "subshape_id":  null,
+                         "x":  0.33333329201251882,
+                         "y":  0.0626951036085858,
+                         "dirx":  -0.0028622730449423539,
+                         "diry":  0.99999590368811819
+                     }
+                 ]
+    },
+    {
+        "name":  "cap",
+        "width":  0.1249999968629134,
+        "height":  0.2499999937258259,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  6,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               1
+                                           ],
+                         "x":  0.062499956080789072,
+                         "y":  0.2499999937258259,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  0.062499956080789072,
+                         "y":  0,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               3
+                                           ],
+                         "x":  0,
+                         "y":  0.1015627117533366,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               3
+                                           ],
+                         "x":  0.1249999968629134,
+                         "y":  0.1015627117533366,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               4
+                                           ],
+                         "x":  0,
+                         "y":  0.14843771175333659,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               4
+                                           ],
+                         "x":  0.1249999968629134,
+                         "y":  0.14843771175333659,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "ind",
+        "width":  0.37500008297237247,
+        "height":  0.1154648938070479,
+        "is_group":  false,
+        "pin_method":  "top_level_connection_pts",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "Diode",
+        "width":  0.1874999692173393,
+        "height":  0.24999995914980341,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  2,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               3
+                                           ],
+                         "x":  0.094726425382977625,
+                         "y":  0.249999959007516,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               4
+                                           ],
+                         "x":  0.093934125502933466,
+                         "y":  5.1063145322148038E-11,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "Diode2",
+        "width":  0.1875000042788964,
+        "height":  0.24999999083005339,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  4,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  0,
+                         "y":  0.205882318985215,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  0.1875,
+                         "y":  0.205882318985215,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               3
+                                           ],
+                         "x":  0.093750019670226115,
+                         "y":  0.24999999083005339,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               4
+                                           ],
+                         "x":  0.093750007717625664,
+                         "y":  -8.8817841970012523E-16,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "Antenna",
+        "width":  0.125,
+        "height":  0.125,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  1,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  0.0625,
+                         "y":  0,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "Switch",
+        "width":  0.249999917470495,
+        "height":  0.13490866137926361,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  2,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               1,
+                                               2
+                                           ],
+                         "x":  0.207812431397349,
+                         "y":  0,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               1,
+                                               2
+                                           ],
+                         "x":  0.249999917470495,
+                         "y":  0,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "Switch 2",
+        "width":  0.23172799873449981,
+        "height":  0.131911194760038,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  2,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               4
+                                           ],
+                         "x":  0.23172799873449981,
+                         "y":  0.0078122952783701294,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               5
+                                           ],
+                         "x":  0.23172799873449981,
+                         "y":  0.1240991047112914,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "sine",
+        "width":  0.1171875,
+        "height":  0.1171875,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "current source",
+        "width":  0.1249999968629139,
+        "height":  0.1249999968629139,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "VDC",
+        "width":  0.128038268090559,
+        "height":  0.1191246632594654,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "Inoise",
+        "width":  0.1263588423422157,
+        "height":  0.12635884234221531,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "gm.120",
+        "width":  0.174014559432627,
+        "height":  0.174014559432627,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "VNoise",
+        "width":  0.25,
+        "height":  0.25,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "Q-select",
+        "width":  0.125,
+        "height":  0.125,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "Node",
+        "width":  0.14062499695203459,
+        "height":  0.062499913730119872,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  1,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               1,
+                                               1
+                                           ],
+                         "x":  0,
+                         "y":  0.015624999661335671,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "Dot",
+        "width":  0.03125,
+        "height":  0.03125,
+        "is_group":  false,
+        "pin_method":  "top_level_connection_pts",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "Master.187",
+        "width":  0.062499998930358291,
+        "height":  0.062500167963372988,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  4,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               1
+                                           ],
+                         "x":  0.062499998930357632,
+                         "y":  4.9890136466501644E-10,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               1
+                                           ],
+                         "x":  5.0692284370157381E-08,
+                         "y":  0.062500169901571034,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  0.062499998930357632,
+                         "y":  0.062499998930357847,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  4.9890069853120167E-10,
+                         "y":  4.9890136466501644E-10,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "Master.192",
+        "width":  0.080645161290322953,
+        "height":  0.078125000000000222,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  2,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               2,
+                                               1
+                                           ],
+                         "x":  0.062499998930357667,
+                         "y":  4.9890136466501779E-10,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               2,
+                                               1
+                                           ],
+                         "x":  5.0692284370157427E-08,
+                         "y":  0.062500169901571936,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "VNoise_alt",
+        "width":  0.14062499647077861,
+        "height":  0.1480263120745029,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "NMOS",
+        "width":  0.19685057138623849,
+        "height":  0.19685044027539964,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  3,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               3
+                                           ],
+                         "x":  0,
+                         "y":  0.098425199806789543,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               6
+                                           ],
+                         "x":  0.1968503996135802,
+                         "y":  -1.7763568394002509E-15,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               7
+                                           ],
+                         "x":  0.1968503996135802,
+                         "y":  0.19685044027539969,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "NMOS2",
+        "width":  0.24372566675368021,
+        "height":  0.25000000168931069,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  4,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               1,
+                                               2
+                                           ],
+                         "x":  -1.3745951815965279E-16,
+                         "y":  0.124999973335095,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               1,
+                                               5
+                                           ],
+                         "x":  0.24372545407760429,
+                         "y":  0.25,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  0.24372566675368021,
+                         "y":  0.042968712150435177,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  0.24372566675368021,
+                         "y":  2.2204460492503131E-16,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "PMOS",
+        "width":  0.1968505713862384,
+        "height":  0.1968504389452379,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  3,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  -1.110223024625157E-16,
+                         "y":  0.0984251984766269,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               5
+                                           ],
+                         "x":  0.19685039961358011,
+                         "y":  -1.330164423052338E-09,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               6
+                                           ],
+                         "x":  0.19685039961358011,
+                         "y":  0.196850438945237,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "NMOS3",
+        "width":  0.24999999458139621,
+        "height":  0.37499999458139671,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  5,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               3
+                                           ],
+                         "x":  0,
+                         "y":  0.18514717694847871,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               6
+                                           ],
+                         "x":  0.2499998116794924,
+                         "y":  0.37499999458139749,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               7
+                                           ],
+                         "x":  0.24999999458139621,
+                         "y":  0.05859374915334481,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               7
+                                           ],
+                         "x":  0.24999999458139621,
+                         "y":  1.7763568394002509E-15,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               8
+                                           ],
+                         "x":  0.24999999458139621,
+                         "y":  0.074058741139483963,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "PMOS2",
+        "width":  0.243725666753674,
+        "height":  0.25,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  3,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  -1.3745951815965279E-16,
+                         "y":  0.124999973335095,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               5
+                                           ],
+                         "x":  0.24372545407760429,
+                         "y":  -1.6893084290027749E-09,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               6
+                                           ],
+                         "x":  0.24372545407760429,
+                         "y":  0.25,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "NPN",
+        "width":  0.25781251879578271,
+        "height":  0.37500030208717039,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  4,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  0.25781251879578271,
+                         "y":  0.060547032181846212,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               3
+                                           ],
+                         "x":  0,
+                         "y":  0.1875003020871695,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               5
+                                           ],
+                         "x":  0.24999999458139671,
+                         "y":  -8.8817841970012523E-16,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               6
+                                           ],
+                         "x":  0.25000012733719318,
+                         "y":  0.3750003020871695,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "PNP",
+        "width":  0.25100597520435391,
+        "height":  0.37500015036625989,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  3,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               3
+                                           ],
+                         "x":  0,
+                         "y":  0.18750015036625989,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               5
+                                           ],
+                         "x":  0.25100597520435391,
+                         "y":  0,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               6
+                                           ],
+                         "x":  0.25,
+                         "y":  0.37500015036625989,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "TGate\\",
+        "width":  0.44667658730158522,
+        "height":  0.31944444444444459,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  4,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               1,
+                                               2,
+                                               1
+                                           ],
+                         "x":  0,
+                         "y":  0,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               1,
+                                               2,
+                                               1
+                                           ],
+                         "x":  0.0624999776482575,
+                         "y":  0,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               5
+                                           ],
+                         "x":  0.2233382936507908,
+                         "y":  0.31944444444444381,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               6
+                                           ],
+                         "x":  0.2233382936507908,
+                         "y":  -8.8817841970012523E-16,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "Slices",
+        "width":  3.0273432983219379,
+        "height":  0.88610156716179134,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "Dflop",
+        "width":  0.40625042915345227,
+        "height":  0.3750000089406989,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "LowPass",
+        "width":  0.28125,
+        "height":  0.25,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "Mixer",
+        "width":  0.25,
+        "height":  0.25,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "Amp",
+        "width":  0.25,
+        "height":  0.25,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "DiffAmp",
+        "width":  0.42361111111111122,
+        "height":  0.39409722222222138,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "INverter",
+        "width":  0.2851565809687493,
+        "height":  0.25,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "VGA",
+        "width":  0.3125,
+        "height":  0.28125000835750141,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  1,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  0.28125,
+                         "y":  0.28125,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "Comp",
+        "width":  0.4375,
+        "height":  0.404296875,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "ADC",
+        "width":  0.1968503937007875,
+        "height":  0.15748031496062961,
+        "is_group":  false,
+        "pin_method":  "top_level_connection_pts",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "ADC2",
+        "width":  0.28125000000000089,
+        "height":  0.25,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  2,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  0.28125,
+                         "y":  0,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  0.03125,
+                         "y":  0.25,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "AND",
+        "width":  0.3125,
+        "height":  0.25020833333333209,
+        "is_group":  false,
+        "pin_method":  "top_level_connection_pts",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "OR",
+        "width":  0.31250022678840139,
+        "height":  0.25000012793191578,
+        "is_group":  false,
+        "pin_method":  "top_level_connection_pts",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "Summation",
+        "width":  0.1552734375,
+        "height":  0.125,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "LNTA",
+        "width":  0.124999997290698,
+        "height":  0.15625,
+        "is_group":  false,
+        "pin_method":  "top_level_connection_pts",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "Phase Shift",
+        "width":  0.25,
+        "height":  0.1249999999999965,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "dP",
+        "width":  0.23915370770135169,
+        "height":  0.129637244152045,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "dt",
+        "width":  0.19216579861111741,
+        "height":  0.1380208333333233,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "jump",
+        "width":  0.0477764386209766,
+        "height":  0.18749999312253959,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "squarewave",
+        "width":  1.844734174482463,
+        "height":  0.18750015646219609,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "SmallSine",
+        "width":  0.1177306145845325,
+        "height":  0.078747161713220437,
+        "is_group":  false,
+        "pin_method":  "top_level_connection_pts",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "dotdot",
+        "width":  0.280198276452819,
+        "height":  0.052759735407894533,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "Coupler",
+        "width":  0.2500000304796488,
+        "height":  0.37506952505957969,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  6,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               2
+                                           ],
+                         "x":  1.1102230246251569E-15,
+                         "y":  0.15627301178542119,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               3
+                                           ],
+                         "x":  0.25000003047964992,
+                         "y":  3.2354096990871988E-05,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               3
+                                           ],
+                         "x":  0.218749902465134,
+                         "y":  3.2354096990871988E-05,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               4
+                                           ],
+                         "x":  1.1102230246251569E-15,
+                         "y":  0.2187730104307706,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               5
+                                           ],
+                         "x":  0.25000003047964992,
+                         "y":  0.375037170962595,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               5
+                                           ],
+                         "x":  0.21875010159882541,
+                         "y":  0.37503717096259592,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "photon",
+        "width":  0.22534695471649932,
+        "height":  0.0334655966031419,
+        "is_group":  false,
+        "pin_method":  "top_level_connection_pts",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "MZI",
+        "width":  1.593750051084603,
+        "height":  0.46881952505957969,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  2,
+        "pins":  [
+                     {
+                         "subshape_path":  [
+                                               6
+                                           ],
+                         "x":  0.6874998519509079,
+                         "y":  3.2354096990871988E-05,
+                         "dirx":  null,
+                         "diry":  null
+                     },
+                     {
+                         "subshape_path":  [
+                                               6
+                                           ],
+                         "x":  0.93750001071755262,
+                         "y":  2.5164296594937241E-05,
+                         "dirx":  null,
+                         "diry":  null
+                     }
+                 ]
+    },
+    {
+        "name":  "Laser",
+        "width":  0.5,
+        "height":  0.4375,
+        "is_group":  true,
+        "pin_method":  "geometric_edge_endpoints",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    },
+    {
+        "name":  "Master.166",
+        "width":  0.2109375358982524,
+        "height":  0.1875,
+        "is_group":  false,
+        "pin_method":  "top_level_connection_pts",
+        "pin_count":  0,
+        "pins":  [
+
+                 ]
+    }
+]

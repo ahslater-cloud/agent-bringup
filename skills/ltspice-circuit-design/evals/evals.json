@@ -1,0 +1,44 @@
+{
+  "skill_name": "ltspice-circuit-design",
+  "evals": [
+    {
+      "id": 0,
+      "eval_name": "buck-converter-gen",
+      "prompt": "Can you build me a synchronous buck converter for LTSpice? 12V input, 5V/2A output, switching around 500kHz. I want to open it in LTSpice, run it, and check the output ripple.",
+      "expected_output": "A .cir netlist (source of truth) implementing a synchronous buck converter with reasonable component values for the stated specs (12V in, 5V/2A out, ~500kHz switching), including .meas directives relevant to ripple, plus a best-effort .asc schematic. Clear instructions on opening/running in the LTSpice GUI.",
+      "files": [],
+      "assertions": [
+        "Produces a .cir netlist file",
+        "Produces a .asc schematic file",
+        "Netlist includes a ground reference (node 0)",
+        "Netlist switching frequency is near 500kHz (~2us period)",
+        "Netlist includes a .meas directive relevant to output ripple (e.g. PP)",
+        "Response tells the user how to open/run the file in the LTSpice GUI"
+      ]
+    },
+    {
+      "id": 1,
+      "eval_name": "clipping-debug",
+      "prompt": "Here's a netlist for a non-inverting amp I built. When I run it in LTSpice the output looks flat-topped/clipped instead of a clean sine. Can you tell what's wrong?",
+      "expected_output": "Correctly identifies the gain (1+R2/R1 = 101) drives the ideal 0.5V input to ~50V, far exceeding the +-5V supply rails, causing clipping. Suggests a concrete fix (lower gain via R2/R1 ratio, or reduce input amplitude, or raise supply rails) tied to the specific components.",
+      "files": ["input_files/opamp_circuit.cir"],
+      "assertions": [
+        "Correctly computes the gain as 1+R2/R1 = 101",
+        "Identifies that 101x gain on a 0.5V input (~50V ideal) far exceeds the +-5V supply rails as the cause of clipping",
+        "Suggests a concrete fix tied to specific components (e.g. lower R2/R1 ratio, reduce input amplitude, or raise supply rails)"
+      ]
+    },
+    {
+      "id": 2,
+      "eval_name": "log-warning",
+      "prompt": "I ran my filter circuit in LTSpice and got this in the log file, not sure what it means or if my sim is even valid:\n\nLTspice 24.1.0 for Windows\nCircuit: C:\\Users\\me\\Desktop\\rc_filter.cir\nStart Time: Wed Aug 26 10:00:00 2026\nsolver = Normal\nmethod = modified trap\nWARNING: Node fb is floating.\n\nDirect Newton iteration for .op point succeeded.\nTotal elapsed time: 0.05 seconds.\n\nvout_pk: MAX(V(out))=0.999998 FROM 0 TO 0.005",
+      "expected_output": "Explains that the floating-node warning means node 'fb' has no defined DC path / is connected to only one thing, that the sim still ran but that node's value is meaningless, and points the user toward checking their netlist/schematic for a missing connection at that node rather than dismissing it as harmless.",
+      "files": [],
+      "assertions": [
+        "Explains that a floating node has no defined DC path / is under-connected",
+        "Specifically references node 'fb' by name",
+        "Clarifies the sim still ran and printed a result, but notes that result should be treated as suspect rather than dismissing the warning as harmless"
+      ]
+    }
+  ]
+}

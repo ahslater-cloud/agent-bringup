@@ -1,0 +1,780 @@
+{
+  "_comment": "Hand-verified pin definitions for the highest-priority masters in BaseStencil.vssx, cross-checked against the stencil's raw OOXML geometry. Every pin is expressed uniformly as a local (x,y) in the DROPPED INSTANCE's own coordinate frame (origin at the shape's lower-left corner, inches, before rotation) plus an outward direction. That uniformity matters: the generator needs each pin's true absolute page position to build orthogonal routes, so it transforms these local coords rather than trying to re-derive geometry from sub-shape internals at wire time. Fall back to component_catalog.json (unverified, best-effort) for anything not listed here; see component_notes.md.",
+  "_dir_meaning": "Direction the wire should leave the pin: left|right|up|down. Routing stubs out along this direction before turning, which is what keeps wires off the symbol body.",
+  "masters": {
+    "res": {
+      "verified": true,
+      "notes": "Horizontal by default; both pins sit at mid-height, and the drawn body spans the full 0.25in bounding-box width. CORRECTION: pin 2 was previously recorded at local x=0.3333 from the master's formal Connection Points row. That row is NOT where the lead is drawn - a HitTest sweep across the dropped shape finds geometry only out to x=0.25 (0.2500 hits, 0.2525 does not), and a rendered schematic showed a visible 0.06in gap between the resistor's right lead and the wire. Pin-to-pin length is therefore 0.25in, not 0.333in. Rotate 90deg for a vertical resistor.",
+      "pins": [
+        {
+          "name": "1",
+          "x": 0.0,
+          "y": 0.0625,
+          "dir": "left"
+        },
+        {
+          "name": "2",
+          "x": 0.25,
+          "y": 0.0625,
+          "dir": "right"
+        }
+      ]
+    },
+    "cap": {
+      "verified": true,
+      "notes": "Vertical by default (2 leads, top and bottom). The four plate-line endpoints are decorative, not pins.",
+      "pins": [
+        {
+          "name": "1",
+          "x": 0.0625,
+          "y": 0.0,
+          "dir": "down"
+        },
+        {
+          "name": "2",
+          "x": 0.0625,
+          "y": 0.25,
+          "dir": "up"
+        }
+      ]
+    },
+    "ind": {
+      "verified": true,
+      "notes": "Horizontal coil, no formal connection points at all in the master - these are the literal endpoints of its Geometry path, read from the raw master XML.",
+      "pins": [
+        {
+          "name": "1",
+          "x": 0.375,
+          "y": 0.0565,
+          "dir": "right"
+        },
+        {
+          "name": "2",
+          "x": 0.0,
+          "y": 0.0526,
+          "dir": "left"
+        }
+      ]
+    },
+    "GND": {
+      "verified": true,
+      "notes": "Single pin at the top; the hatching below is decorative. Wire enters from above.",
+      "pins": [
+        {
+          "name": "1",
+          "x": 0.0625,
+          "y": 0.1244,
+          "dir": "up"
+        }
+      ]
+    },
+    "VDD": {
+      "verified": true,
+      "notes": "Single pin at the bottom; wire enters from below.",
+      "pins": [
+        {
+          "name": "1",
+          "x": 0.0938,
+          "y": 0.0,
+          "dir": "down"
+        }
+      ]
+    },
+    "NMOS": {
+      "verified": true,
+      "notes": "Gate on the left edge, drain top-right, source bottom-right (this library's drawing convention). Sanity-check polarity visually if bias direction matters.",
+      "pins": [
+        {
+          "name": "gate",
+          "x": 0.0,
+          "y": 0.0984,
+          "dir": "left"
+        },
+        {
+          "name": "drain",
+          "x": 0.1969,
+          "y": 0.1969,
+          "dir": "up"
+        },
+        {
+          "name": "source",
+          "x": 0.1969,
+          "y": 0.0,
+          "dir": "down"
+        }
+      ]
+    },
+    "PMOS": {
+      "verified": true,
+      "notes": "Same three-terminal geometry as NMOS. The drain/source NAMING is a best guess (same top=drain convention); confirm visually for polarity-sensitive circuits.",
+      "pins": [
+        {
+          "name": "gate",
+          "x": 0.0,
+          "y": 0.0984,
+          "dir": "left"
+        },
+        {
+          "name": "drain",
+          "x": 0.1969,
+          "y": 0.1969,
+          "dir": "up"
+        },
+        {
+          "name": "source",
+          "x": 0.1969,
+          "y": 0.0,
+          "dir": "down"
+        }
+      ]
+    },
+    "NPN": {
+      "verified": true,
+      "notes": "Base on the left edge, collector top-right, emitter bottom-right - standard BJT convention.",
+      "pins": [
+        {
+          "name": "base",
+          "x": 0.0,
+          "y": 0.1875,
+          "dir": "left"
+        },
+        {
+          "name": "collector",
+          "x": 0.25,
+          "y": 0.375,
+          "dir": "up"
+        },
+        {
+          "name": "emitter",
+          "x": 0.25,
+          "y": 0.0,
+          "dir": "down"
+        }
+      ]
+    },
+    "PNP": {
+      "verified": true,
+      "notes": "Same layout as NPN; only the emitter arrow direction differs (decorative).",
+      "pins": [
+        {
+          "name": "base",
+          "x": 0.0,
+          "y": 0.1875,
+          "dir": "left"
+        },
+        {
+          "name": "collector",
+          "x": 0.25,
+          "y": 0.375,
+          "dir": "up"
+        },
+        {
+          "name": "emitter",
+          "x": 0.251,
+          "y": 0.0,
+          "dir": "down"
+        }
+      ]
+    },
+    "Amp": {
+      "verified": true,
+      "notes": "Ideal gain block / op-amp triangle, 0.25x0.25, apex pointing right. CORRECTION: this master's formal Connection Points rows 2 and 3 are NOT differential inputs - they are glue points sitting ON the triangle's slanted hypotenuse edges (verified: row 2 at local (0.1388,0.1806) lies exactly on the line from (0,0.25) to the apex). Wiring to them draws into the symbol body. The real inputs are on the vertical LEFT edge (x=0), so they are defined here as explicit left-edge points at 70%/30% of height. This master carries no +/- markings, so which input is inverting is our convention, not the symbol's - use DiffAmp when the polarity needs to be visible to a reader. Single-ended pin 'in' sits at mid-height (y=0.125), level with 'out', so a buffer/gain block drawn with it has input and output wires on one straight line - use it whenever only one input is wired. Pin 'hf' sits on the upper slanted edge at mid-width, pointing up: a second (high-frequency) output tap, as on a TIA with separate HF/LF outputs.",
+      "pins": [
+        {
+          "name": "out",
+          "x": 0.25,
+          "y": 0.125,
+          "dir": "right"
+        },
+        {
+          "name": "in",
+          "x": 0.0,
+          "y": 0.125,
+          "dir": "left"
+        },
+        {
+          "name": "in_plus",
+          "x": 0.0,
+          "y": 0.175,
+          "dir": "left"
+        },
+        {
+          "name": "in_minus",
+          "x": 0.0,
+          "y": 0.075,
+          "dir": "left"
+        },
+        {
+          "name": "hf",
+          "x": 0.125,
+          "y": 0.1875,
+          "dir": "up"
+        }
+      ]
+    },
+    "DiffAmp": {
+      "verified": true,
+      "notes": "Op-amp triangle WITH drawn '+' and '-' markings - prefer this over Amp whenever input polarity should be readable. Group bbox is 0.4236x0.3941, but the triangle body sits inset: its left edge is at local x=0.0798 and it spans y 0..0.375, so input pins go on x=0.0798 (not x=0). Same hypotenuse caveat as Amp applies to the master's own rows 2/3 - not used here. The '+' glyph is drawn in the upper half and '-' in the lower half, so in_plus is the upper pin.",
+      "pins": [
+        {
+          "name": "out",
+          "x": 0.4236,
+          "y": 0.1875,
+          "dir": "right"
+        },
+        {
+          "name": "in_plus",
+          "x": 0.0798,
+          "y": 0.2625,
+          "dir": "left"
+        },
+        {
+          "name": "in_minus",
+          "x": 0.0798,
+          "y": 0.1125,
+          "dir": "left"
+        }
+      ]
+    },
+    "Diode": {
+      "verified": true,
+      "notes": "Vertical diode, 0.1875x0.25 bbox, hollow triangle. Verified by rendering the dropped master: the triangle apex and the cathode bar are both at the TOP, so conventional current flows bottom->top. Anode is the bottom lead (y=0), cathode the top lead (y=0.25); both leads sit at local x=0.0938. Rotate 90/180/270 for other orientations - e.g. angle 90 puts the cathode at the left.",
+      "pins": [
+        {
+          "name": "anode",
+          "x": 0.0938,
+          "y": 0.0,
+          "dir": "down"
+        },
+        {
+          "name": "cathode",
+          "x": 0.0938,
+          "y": 0.25,
+          "dir": "up"
+        }
+      ]
+    },
+    "Diode2": {
+      "verified": true,
+      "notes": "Same geometry and orientation as Diode (cathode bar at top, anode at bottom) but with a SOLID filled triangle - verified in the same render. Useful when two diode flavours need to be visually distinguished in one schematic; electrically it is just a diode symbol, not a Zener (this stencil has no bent-bar Zener/TVS symbol).",
+      "pins": [
+        {
+          "name": "anode",
+          "x": 0.0938,
+          "y": 0.0,
+          "dir": "down"
+        },
+        {
+          "name": "cathode",
+          "x": 0.0938,
+          "y": 0.25,
+          "dir": "up"
+        }
+      ]
+    },
+    "Node": {
+      "verified": true,
+      "notes": "Terminal/test-point marker. Despite the 0.1406x0.0625 bounding box the only thing drawn is a small circle: a HitTest sweep puts its geometry at x 0.065-0.125, y 0.003-0.060, i.e. a circle of radius ~0.030 centred at local (0.095, 0.031). There is no lead, and the master's formal connection point at local (0,0.0156) sits ~0.07in clear of the circle - wiring to it leaves a visible gap. The pin below is therefore the circle's LEFT edge, which reads as a terminal on the RIGHT-hand side of a schematic as dropped; set flipX to face it the other way for an input terminal on the left. Label it with an annotation, not shape text.",
+      "pins": [
+        {
+          "name": "1",
+          "x": 0.065,
+          "y": 0.0312,
+          "dir": "left"
+        }
+      ]
+    },
+    "NMOS2": {
+      "verified": true,
+      "notes": "0.2437x0.25. Verified from a 0.005in HitTest grid over the dropped master (an ASCII hit map is the quickest way to settle a grouped symbol): gate lead runs along y=0.125 from the left edge to x=0.07; the gate plate is the vertical at x=0.067 and the channel bar the vertical at x=0.097; the upper lead is horizontal at y=0.200 then turns UP to y=0.25 at x=0.2425, and the lower lead is horizontal at y=0.050 then turns DOWN to y=0 at the same x. Every stroke in this master is 0.0208in, matching res/cap/GND/VDD, so PREFER NMOS2 over NMOS in any schematic: NMOS draws its gate and channel at 0.0104in and visibly thins where a wire meets it. The arrow on the lower lead points away from the channel, i.e. bottom = source, top = drain, the same convention as NMOS.",
+      "pins": [
+        {
+          "name": "gate",
+          "x": 0.0,
+          "y": 0.125,
+          "dir": "left"
+        },
+        {
+          "name": "drain",
+          "x": 0.2425,
+          "y": 0.25,
+          "dir": "up"
+        },
+        {
+          "name": "source",
+          "x": 0.2425,
+          "y": 0.0,
+          "dir": "down"
+        }
+      ]
+    },
+    "PMOS2": {
+      "verified": true,
+      "notes": "0.2437x0.25. Verified from a 0.005in HitTest grid over the dropped master (an ASCII hit map is the quickest way to settle a grouped symbol): gate lead runs along y=0.125 from the left edge to x=0.07; the gate plate is the vertical at x=0.067 and the channel bar the vertical at x=0.097; the upper lead is horizontal at y=0.200 then turns UP to y=0.25 at x=0.2425, and the lower lead is horizontal at y=0.050 then turns DOWN to y=0 at the same x. Geometrically identical to NMOS2 and likewise uniformly 0.0208in, so prefer it over PMOS. The difference is the arrow: it sits on the UPPER lead pointing in toward the gate, which is the usual way a PMOS is drawn, so here top = source and bottom = drain - the opposite of NMOS2.",
+      "pins": [
+        {
+          "name": "gate",
+          "x": 0.0,
+          "y": 0.125,
+          "dir": "left"
+        },
+        {
+          "name": "source",
+          "x": 0.2425,
+          "y": 0.25,
+          "dir": "up"
+        },
+        {
+          "name": "drain",
+          "x": 0.2425,
+          "y": 0.0,
+          "dir": "down"
+        }
+      ]
+    },
+    "DiffAmpM": {
+      "verified": true,
+      "notes": "ClaudeStencil-only copy of DiffAmp with the '-' glyph on top and '+' below (built by build_claude_stencil.ps1). Use it wherever the inverting input should be the upper pin: flipping DiffAmp does not work, because its glyphs are text boxes that don't mirror. Geometry is identical to DiffAmp, so only the input pin names swap.",
+      "pins": [
+        {
+          "name": "out",
+          "x": 0.4236,
+          "y": 0.1875,
+          "dir": "right"
+        },
+        {
+          "name": "in_plus",
+          "x": 0.0798,
+          "y": 0.1125,
+          "dir": "left"
+        },
+        {
+          "name": "in_minus",
+          "x": 0.0798,
+          "y": 0.2625,
+          "dir": "left"
+        }
+      ]
+    },
+    "Pad": {
+      "verified": true,
+      "notes": "ClaudeStencil-only bond pad (Galal & Razavi style): a 0.15in square with an X, heavy stroke, built by build_claude_stencil.ps1. One pin, at top centre, where the wire comes down into the pad.",
+      "pins": [
+        {
+          "name": "1",
+          "x": 0.075,
+          "y": 0.15,
+          "dir": "up"
+        }
+      ]
+    },
+    "Switch": {
+      "verified": true,
+      "notes": "Stencil's original SPST (prefer SwitchOpen/SwitchClosed from ClaudeStencil). Its sub-shapes: leads at y=0.0099 from x 0-0.05 and 0.208-0.25, but the left lead is one polyline with the blade, so it can't be thinned; contacts are filled circles r~0.0098 at x 0.0517 and 0.209. Pins are the lead ends (corrected from the contact edges, which left the leads overlaid by wires).",
+      "pins": [
+        {
+          "name": "1",
+          "x": 0.0,
+          "y": 0.0099,
+          "dir": "left"
+        },
+        {
+          "name": "2",
+          "x": 0.25,
+          "y": 0.0099,
+          "dir": "right"
+        }
+      ]
+    },
+    "VDC": {
+      "verified": true,
+      "notes": "DC voltage source: a white-filled circle (diameter 0.1172in, centre local (0.0694, 0.0605)) with '+' text above '-' text; no leads and no formal connection points. Filled, so a HitTest grid hits the whole disc; geometry read from the Sheet.2 sub-shape. Pins are the top and bottom of the circle, '+' on top as dropped.",
+      "pins": [
+        {
+          "name": "plus",
+          "x": 0.0694,
+          "y": 0.1191,
+          "dir": "up"
+        },
+        {
+          "name": "minus",
+          "x": 0.0694,
+          "y": 0.0019,
+          "dir": "down"
+        }
+      ]
+    },
+    "SwitchOpen": {
+      "verified": true,
+      "notes": "ClaudeStencil-only SPST switch, open, built by build_claude_stencil.ps1: thin separate leads, filled contacts (r 0.0098 at x 0.0517 and 0.209), heavy blade. Pins at the lead ends, 0.0098in above the shape's bottom edge; both switches share pin positions relative to the bottom-left corner.",
+      "pins": [
+        {
+          "name": "1",
+          "x": 0.0,
+          "y": 0.0098,
+          "dir": "left"
+        },
+        {
+          "name": "2",
+          "x": 0.25,
+          "y": 0.0098,
+          "dir": "right"
+        }
+      ]
+    },
+    "SwitchClosed": {
+      "verified": true,
+      "notes": "ClaudeStencil-only SPST switch, closed, built by build_claude_stencil.ps1: thin separate leads, filled contacts (r 0.0098 at x 0.0517 and 0.209), heavy blade. Pins at the lead ends, 0.0098in above the shape's bottom edge; both switches share pin positions relative to the bottom-left corner.",
+      "pins": [
+        {
+          "name": "1",
+          "x": 0.0,
+          "y": 0.0098,
+          "dir": "left"
+        },
+        {
+          "name": "2",
+          "x": 0.25,
+          "y": 0.0098,
+          "dir": "right"
+        }
+      ]
+    },
+    "VDCsym": {
+      "verified": true,
+      "notes": "ClaudeStencil-only DC voltage source built by build_claude_stencil.ps1: white-filled circle, diameter 0.2in, filling the group exactly, with '+' and '-' drawn as lines centred on the vertical axis at +/- D/4 (the stencil's VDC has askew text glyphs and is too small, 0.117in, for centred signs). No leads. Pins at the top and bottom of the circle, '+' on top as dropped.",
+      "pins": [
+        {
+          "name": "plus",
+          "x": 0.1,
+          "y": 0.2,
+          "dir": "up"
+        },
+        {
+          "name": "minus",
+          "x": 0.1,
+          "y": 0.0,
+          "dir": "down"
+        }
+      ]
+    },
+    "LowPass": {
+      "verified": true,
+      "notes": "Low-pass filter block, 0.28125x0.25 square with a filter-response glyph. Input on the left edge and output on the right edge, both at mid-height.",
+      "pins": [
+        {
+          "name": "in",
+          "x": 0.0,
+          "y": 0.125,
+          "dir": "left"
+        },
+        {
+          "name": "out",
+          "x": 0.28125,
+          "y": 0.125,
+          "dir": "right"
+        }
+      ]
+    },
+    "MZI": {
+      "verified": true,
+      "notes": "Integrated-photonic Mach-Zehnder interferometer (red waveguides), 1.594x0.469 group: arms at local y=0 and y=0.375 (NOT the group top - the phase-shifter box, 0.70-0.90 x 0.28-0.469, centred on the upper arm, overhangs it and sets the group height). Pin 'phase' is the top edge of that box, for an electrical phase-control wire. With flipY the box (and this pin) move to the lower arm and the pin points down; the phi glyph stays upright. Replace the glyph text after drawing if another label is needed.",
+      "pins": [
+        {
+          "name": "phase",
+          "x": 0.8,
+          "y": 0.469,
+          "dir": "up"
+        }
+      ]
+    },
+    "Block": {
+      "verified": true,
+      "notes": "ClaudeStencil-only generic labelled box (modulator, VNA, instrument), 0.3x0.18, heavy stroke, white fill. Pins at the middle of each side. Put its label in an annotation centred on it.",
+      "pins": [
+        {
+          "name": "left",
+          "x": 0.0,
+          "y": 0.09,
+          "dir": "left"
+        },
+        {
+          "name": "right",
+          "x": 0.3,
+          "y": 0.09,
+          "dir": "right"
+        },
+        {
+          "name": "top",
+          "x": 0.15,
+          "y": 0.18,
+          "dir": "up"
+        },
+        {
+          "name": "bottom",
+          "x": 0.15,
+          "y": 0.0,
+          "dir": "down"
+        }
+      ]
+    },
+    "PadThru": {
+      "verified": true,
+      "notes": "ClaudeStencil-only in-line bond pad: the Pad boxed-X (0.15in square) with pins on the left and right edges at mid-height, for a signal line that passes through a pad.",
+      "pins": [
+        {
+          "name": "left",
+          "x": 0.0,
+          "y": 0.075,
+          "dir": "left"
+        },
+        {
+          "name": "right",
+          "x": 0.15,
+          "y": 0.075,
+          "dir": "right"
+        }
+      ]
+    },
+    "VACsym": {
+      "verified": true,
+      "notes": "ClaudeStencil-only AC (sine) source built by build_claude_stencil.ps1: the VDCsym 0.2in white-filled circle with one thin sine period inside, no leads. Pins at the top and bottom of the circle; 'plus' is the top.",
+      "pins": [
+        {
+          "name": "plus",
+          "x": 0.1,
+          "y": 0.2,
+          "dir": "up"
+        },
+        {
+          "name": "minus",
+          "x": 0.1,
+          "y": 0.0,
+          "dir": "down"
+        }
+      ]
+    },
+    "Inv": {
+      "verified": true,
+      "notes": "Logic inverter with output bubble, 0.31x0.42: triangle (0,0.06)-(0,0.36)-(0.26,0.21), heavy; thin supply leads at x=0.10 from the slanted edges to the bbox top/bottom. Built by build_claude_stencil.ps1 (ClaudeStencil only). Put a drive-strength label ('3x') in an annotation inside the triangle near local (0.09,0.21). flipX for a keeper pointing left. Bubble r=0.025 centred (0.285,0.21).",
+      "pins": [
+        {
+          "name": "in",
+          "x": 0.0,
+          "y": 0.21,
+          "dir": "left"
+        },
+        {
+          "name": "out",
+          "x": 0.31,
+          "y": 0.21,
+          "dir": "right"
+        },
+        {
+          "name": "vdd",
+          "x": 0.1,
+          "y": 0.42,
+          "dir": "up"
+        },
+        {
+          "name": "vss",
+          "x": 0.1,
+          "y": 0.0,
+          "dir": "down"
+        }
+      ]
+    },
+    "Buf": {
+      "verified": true,
+      "notes": "Non-inverting buffer, 0.26x0.42: triangle (0,0.06)-(0,0.36)-(0.26,0.21), heavy; thin supply leads at x=0.10 from the slanted edges to the bbox top/bottom. Built by build_claude_stencil.ps1 (ClaudeStencil only). Put a drive-strength label ('3x') in an annotation inside the triangle near local (0.09,0.21). flipX for a keeper pointing left.",
+      "pins": [
+        {
+          "name": "in",
+          "x": 0.0,
+          "y": 0.21,
+          "dir": "left"
+        },
+        {
+          "name": "out",
+          "x": 0.26,
+          "y": 0.21,
+          "dir": "right"
+        },
+        {
+          "name": "vdd",
+          "x": 0.1,
+          "y": 0.42,
+          "dir": "up"
+        },
+        {
+          "name": "vss",
+          "x": 0.1,
+          "y": 0.0,
+          "dir": "down"
+        }
+      ]
+    },
+    "NMOS4": {
+      "verified": true,
+      "notes": "NMOS2 plus a thin body lead from the channel bar (x=0.0975) at mid-height out to x=0.30, 0.30x0.25. Gate/drain/source identical to NMOS2 (bottom = source).",
+      "pins": [
+        {
+          "name": "gate",
+          "x": 0.0,
+          "y": 0.125,
+          "dir": "left"
+        },
+        {
+          "name": "drain",
+          "x": 0.2425,
+          "y": 0.25,
+          "dir": "up"
+        },
+        {
+          "name": "source",
+          "x": 0.2425,
+          "y": 0.0,
+          "dir": "down"
+        },
+        {
+          "name": "body",
+          "x": 0.3,
+          "y": 0.125,
+          "dir": "right"
+        }
+      ]
+    },
+    "PMOS4": {
+      "verified": true,
+      "notes": "PMOS2 plus a thin body lead from the channel bar (x=0.0975) at mid-height out to x=0.30, 0.30x0.25. Gate/source/drain identical to PMOS2 (top = source).",
+      "pins": [
+        {
+          "name": "gate",
+          "x": 0.0,
+          "y": 0.125,
+          "dir": "left"
+        },
+        {
+          "name": "source",
+          "x": 0.2425,
+          "y": 0.25,
+          "dir": "up"
+        },
+        {
+          "name": "drain",
+          "x": 0.2425,
+          "y": 0.0,
+          "dir": "down"
+        },
+        {
+          "name": "body",
+          "x": 0.3,
+          "y": 0.125,
+          "dir": "right"
+        }
+      ]
+    },
+    "FDAmp": {
+      "verified": true,
+      "notes": "Fully differential amplifier (ClaudeStencil, build_claude_stencil.ps1). 0.4x0.4 triangle, apex (0.4,0.2). Inputs on the left edge, outputs at the ends of thin leads off the slanted edges; drawn + on top, - below for both pairs. 'in' = mid-left for a single-ended input; 'top'/'bot' sit on the slanted edges at x=0.16 for control or reference lines.",
+      "pins": [
+        {
+          "name": "in_plus",
+          "x": 0.0,
+          "y": 0.3,
+          "dir": "left"
+        },
+        {
+          "name": "in_minus",
+          "x": 0.0,
+          "y": 0.1,
+          "dir": "left"
+        },
+        {
+          "name": "in",
+          "x": 0.0,
+          "y": 0.2,
+          "dir": "left"
+        },
+        {
+          "name": "out_plus",
+          "x": 0.4,
+          "y": 0.26,
+          "dir": "right"
+        },
+        {
+          "name": "out_minus",
+          "x": 0.4,
+          "y": 0.14,
+          "dir": "right"
+        },
+        {
+          "name": "top",
+          "x": 0.16,
+          "y": 0.32,
+          "dir": "up"
+        },
+        {
+          "name": "bot",
+          "x": 0.16,
+          "y": 0.08,
+          "dir": "down"
+        }
+      ]
+    },
+    "MixerD": {
+      "verified": true,
+      "notes": "Mixer: 0.3in circle with an X (ClaudeStencil). Pins lie on the circle: differential RF in (rf_p/rf_m) and IF out (out_p/out_m) at +/-0.06 from the horizontal axis, single-ended 'in'/'out' on the axis, 'lo' at the bottom, 'top' at the top.",
+      "pins": [
+        {
+          "name": "rf_p",
+          "x": 0.01252,
+          "y": 0.21,
+          "dir": "left"
+        },
+        {
+          "name": "rf_m",
+          "x": 0.01252,
+          "y": 0.09,
+          "dir": "left"
+        },
+        {
+          "name": "in",
+          "x": 0.0,
+          "y": 0.15,
+          "dir": "left"
+        },
+        {
+          "name": "out_p",
+          "x": 0.28748,
+          "y": 0.21,
+          "dir": "right"
+        },
+        {
+          "name": "out_m",
+          "x": 0.28748,
+          "y": 0.09,
+          "dir": "right"
+        },
+        {
+          "name": "out",
+          "x": 0.3,
+          "y": 0.15,
+          "dir": "right"
+        },
+        {
+          "name": "lo",
+          "x": 0.15,
+          "y": 0.0,
+          "dir": "down"
+        },
+        {
+          "name": "top",
+          "x": 0.15,
+          "y": 0.3,
+          "dir": "up"
+        }
+      ]
+    }
+  }
+}

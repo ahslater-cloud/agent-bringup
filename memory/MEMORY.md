@@ -1,0 +1,25 @@
+- [chat-math-no-inline-dollar](chat-math-no-inline-dollar.md) — NEVER inline $..$ in chat; math only as a single-line $$..$$ alone on its line; 3+ term expressions in $$, Unicode for symbols in passing
+- [chat-math-widget-fallback](chat-math-widget-fallback.md) — Math too complex for $$: show_widget in SVG mode (not HTML+KaTeX), hand-typeset; never call the visualize read_me first
+- [preferences-are-not-retroactive](preferences-are-not-retroactive.md) — A stated preference applies going forward only; never undo or clean up existing work for it, suggest that in one sentence instead
+- [answer-explanation-requests-directly](answer-explanation-requests-directly.md) — Explain/describe requests: lead with the explanation; no tool runs before it, no unrequested analysis after
+- [code-style-not-defensive](code-style-not-defensive.md) — Write tight code: no validation helpers, guard clauses, type coercion or errstate wrappers unless asked; raise safety concerns in chat
+- [confirm-plot-is-live-data](confirm-plot-is-live-data.md) — A plot file may be stale or idealized: confirm it is current data before writing around it; measure a disputed slope from the pixels
+- [sim-results-sanity-check](sim-results-sanity-check.md) — Check every sim result against part ratings and model fit range; outside them = invalid, never explain it; a response need not cut off where the signal ends
+- [latex-manuscript-editing](latex-manuscript-editing.md) — Manuscripts: edit ONLY when asked; review = errors only; Claude writes NO prose; label only referenced eqs; never report compile status
+- [report-style](report-style.md) — Reports: terse figure-driven .tex; board design docs = summary-style bold fragments only, NO commentary; define every symbol; Abs Max + EC tables + per-layer copper PDF
+- [figure-workflow](figure-workflow.md) — Figures: Claude picks Visio or Inkscape; save in Figures\<Name>\ (notes in its README.md) not outputs\; add reusable blocks to ClaudeStencil.vssx (skill assets) without asking
+- [figure-style](figure-style.md) — Schematics: Galal & Razavi JSSC style (bold Arial, name OR value — value whenever known), 1 pt wires on 1.5 pt symbols; input LEFT, output RIGHT, feedback on a lower row
+- [schematic-layout-quality](schematic-layout-quality.md) — Any schematic: orthogonal wires clear of keep-outs, compact, collinear; no text overlapping text/symbols/wires and no wire over a symbol (scripted check, fix all); render and look
+- [external-process-automation-safety](external-process-automation-safety.md) — Never kill a process by name: stop only PIDs Claude spawned, confirm they died, poll for hangs instead of one long timeout
+- [never-close-user-open-files](never-close-user-open-files.md) — Never close a deck/doc the user has open; edit an open PowerPoint deck live via COM (it is the source of truth), user saves
+- [windows-toolchain-gotchas](windows-toolchain-gotchas.md) — py -3 not python; pdflatex can't overwrite an open PDF (-jobname); no backslash code via Bash heredoc; PS 5.1 -Encoding utf8; PS vars case-insensitive
+- [bibtex-key-format](bibtex-key-format.md) — BibTeX keys are lastname_year, e.g. arnaud_2026
+- [ltspice-cells-in-ltspicemodels](ltspice-cells-in-ltspicemodels.md) — Reusable LTSpice cells (.lib + .asy, e.g. ESD source) go in LTSpice\LTSpiceModels\<Cell>\ with the .asy at top level, not outputs\
+- [cadence-virtuoso-net-labels](cadence-virtuoso-net-labels.md) — Virtuoso: no net names on layout = sub-cells lack terminals (q / CIW check) or top view is Layout L without connectivity
+- [pcb-kicad-toolchain](pcb-kicad-toolchain.md) — KiCad version varies by machine (check Program Files\KiCad; 9.x needs python zone fill); AD23 imports only KiCad 6, user now on AD26.11; OSH Park takes the .kicad_pcb (no Gerbers)
+- [pcb-layout](pcb-layout.md) — PCB: decoupling + GND via tight at IC pins, termination R at op-amp output; check every fab rule class; diff user's board edits before regenerating; ALWAYS save boards with planes poured
+- [pcb-routing-rules](pcb-routing-rules.md) — USER'S ROUTING SPEC for every board: ask the user to classify nets (power/signal/RF, dynamic) before routing, mils, fab-min signal widths, power planes preferred else 10 mil, 10/20 & 20/40 vias (thermal-pad vias OK), 0/45/90, no needless hops, pad thermal equality, no GND traces under pours, purposeful GND vias only, uniform caps silk; plane shapes 0/45/90, fewest corners, scored; mask bridges = error, ICs flagged allow
+- [pcb-mechanical-drawing-style](pcb-mechanical-drawing-style.md) — PCB mech drawings = Altium Draftsman style: zoned sheet, dual-unit dims, drill table, notes; build from the spec
+- [pcb-connection-check-copper](pcb-connection-check-copper.md) — KiCad "unconnected" is not an open: judge by copper overlap in the plotted Gerber, report um; re-check the latest save first
+- [slide-metric-cards](slide-metric-cards.md) — Slide metric cards: bold metric name, then navy value, then detail line; never a bare number
+- [pptx-native-equations](pptx-native-equations.md) — Slide equations are native editable PowerPoint math (UnicodeMath + ExecuteMso via COM), never images
