@@ -2,12 +2,13 @@
 # Run once on a new machine, and again after the master changes:
 #   powershell -ExecutionPolicy Bypass -File Install-MemoryIndex.ps1 -WorkDir <folder>
 # -WorkDir is the folder Claude sessions are opened in (default: two levels up from here).
-# -Private is an optional folder of private memories with its own MEMORY.md, installed first when it exists.
+# -Private is an optional folder of private memories with its own MEMORY.md, installed first when it exists
+#          (default: user_specific\memory beside this repo, so it is never inside it).
 # -Only    installs just these memory names (e.g. -Only chat-math-no-inline-dollar,schematic-layout-quality).
 # -Copy    copies the memory bodies next to the index instead of linking here, so this folder can be deleted.
 # Lines already in the index whose name is not in a master (the machine owner's own memories) are kept.
 param([string]$WorkDir = (Split-Path (Split-Path $PSScriptRoot)), [string[]]$Only, [switch]$Copy,
-      [string]$Private = (Join-Path (Split-Path $PSScriptRoot) 'user_specific\memory'))
+      [string]$Private = (Join-Path (Split-Path (Split-Path $PSScriptRoot)) 'user_specific\memory'))
 
 $slug = $WorkDir.TrimEnd('\') -replace '[^A-Za-z0-9]', '-'
 $dst = Join-Path $env:USERPROFILE ".claude\projects\$slug\memory"
