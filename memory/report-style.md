@@ -23,6 +23,7 @@ Reports are very terse and rely on figures.
   - Unrelated facts: one bold-labeled bullet each, one fact per bullet.
   - Captions: name the figure and define at most ~3 symbols; more go in a table.
   - Check before delivering: any text line or caption with 3+ "=" signs, or that covers two topics (values and wiring), gets restructured.
+- **After a value change**, search the figure scripts, plot legends, tables, bullets and captions for the old value, then look at the rendered pages. Values typed into a drawing do not show up in a text search of the report.
 - **Final board reports ship a per-layer copper PDF** (one page per copper layer, board outline, cropped, labeled; kicad-cli `pcb export pdf --mode-multipage`), next to the report.
 - **Format:** `.tex` built with pdflatex, plain sections and figures, easy to hand-edit. No Quarto/Markdown. The user edits between turns, so re-read before changing.
 - **Design-decision reports hold only the user's ideas**: record decisions the user stated; no Claude rationale, recommendations, TBD flags or "Basis" commentary. Raise Claude's views in chat.

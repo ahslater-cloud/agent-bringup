@@ -14,6 +14,11 @@ Before reporting or interpreting any simulation result (LTspice, numpy solver, a
 Separately: a circuit's frequency response need not cut off just because the signal has no content past some frequency. Judge a response
 against what the circuit must do, not against the signal band.
 
+For a feedback loop, also check what the models leave out:
+- Refer every offset to one node and compare it with the largest signal available there. Lowering a gain ahead of an offset raises it at the input.
+- Repeat this check after every gain or time constant change, even when crossover and phase margin stay the same.
+- Say whether a figure uses typical or maximum values, and which conclusions change between them.
+
 **Why:** Claude explained a response peak far above a part's rated frequency, where its lumped model had never been fitted.
 That alone disqualified the result. Claude then called it a problem that the response does not roll off above the signal band, which
 was also wrong.

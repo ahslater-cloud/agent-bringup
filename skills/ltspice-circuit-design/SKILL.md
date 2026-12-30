@@ -52,6 +52,8 @@ The user will typically paste you the contents of the `.log` file after running 
 - The plain-text format of `.meas` results and how to relate them back to the circuit.
 - Common warnings/errors (convergence failures, "time step too small", singular matrix, gmin stepping messages) and what circuit change actually fixes each one — LTSpice's error text is often cryptic to newcomers, so translate it into what's physically wrong with the circuit, not just what to type.
 
+**Offsets belong in loop simulations.** For a servo, integrator or bias loop, add the worst input-referred and output-referred offsets, with both signs, and compare them with the largest signal the sensor or driver can deliver. A loop that locks with ideal parts can fail to lock when offset uses up that range.
+
 **Sanity check every result against the component parameters before interpreting it**. For each part in the signal path, list its datasheet ratings (bandwidth, frequency range, voltage/current limits) and the range its model was fitted or validated over (e.g. a lumped transformer fitted to datasheet insertion loss up to its rated frequency). Any feature of the result that relies on a part outside that range (a peak, a pole, a gain) is invalid: say so, give the valid range, and do not explain or quote that feature. Also judge a response against what the circuit must do, not against the signal band: a response need not cut off because the signal ends.
 
 If the user instead pastes raw waveform data (an exported trace, a `.raw`-derived text file), read it as a table of time/frequency vs. signal values and analyze or plot from that directly.

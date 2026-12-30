@@ -85,6 +85,20 @@ Examples:
   `.model D1N4148 D(IS=2.52n RS=0.568 N=1.752 CJO=4p)`
 - To use a manufacturer subcircuit that isn't in the default library, reference it with `.include <path.lib>` or `.lib <path.lib>` at the top of the netlist and tell the user where to get the file — don't invent subcircuit internals for a real commercial part.
 
+### Check a vendor model before using it
+
+Run the part alone in a small deck and compare with its datasheet before building on it:
+
+- **Gain and polarity** at two or three points of its range. Vendor models written for PSpice can load without an error and still be wrong: LTspice has misread a multi-input `POLY(2)` source line and returned a gain far too high with inverted sign. Replace such a line with an equivalent `B` source and note the change in the `.lib`.
+- **Input impedance.** Models may put a low resistance across an input that the datasheet lists as megohms. It loads any series resistor. Correct it in a wrapper `.subckt` and leave the vendor's subcircuit as it is.
+- **What the model leaves out.** Many omit input and output offset, noise, or supply current. Read the header, then calculate the missing terms from the datasheet and label them "calculated", not "simulated".
+
+### Decks for integrators and slow loops
+
+- **Open-loop AC of a true integrator:** it has no DC feedback, so the output rails at the operating point. Put a very large inductor (`1G`, with some `Rser`) from output to inverting input. It closes the loop at DC only.
+- **Transient:** hold the capacitor in reset with a switch until the bias settles, then release it. `.ic` on the output also works.
+- **Stepping several parameters together:** `.step param n list 1 2 3` with `.param A=table(n,1,a1,2,a2,3,a3)`, one table per parameter.
+
 ### Ideal op-amp: UniversalOpAmp2
 
 For any circuit that just needs "an op-amp" rather than a specific real part, LTSpice bundles an ideal single-pole op-amp subcircuit (`level2`, in `UniversalOpAmp2.lib`) — reach for this instead of inventing behavioral op-amp equations. Verified directly against the shipped `.lib`/`.asy` files (pin order matters — get this wrong and the feedback polarity or supply pins land on the wrong node):
