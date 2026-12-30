@@ -25,7 +25,7 @@ This is the input format `scripts/generate_vsdx.ps1` consumes via `-SpecPath`.
   stroke. Wires are thin and symbol bodies heavy.
 - Annotation text markup: everything is bold; `X_sub` or `M1` renders as an italic letter
   with an upright subscript (`V_DD`, `C_ESD`, `M1`), optionally led by an upright coefficient (`2V_DD`); a lone letter is italic (`C`, `2C`); values,
-  units and words are upright. Give each part one label, either its name or its value.
+  units and words are upright. Give each part one label, its name or its value; stack name over value only for a part the text or tables refer to.
   Default size is `8 pt`.
 - Wire options: `"via": [[x,y], ...]` gives explicit corner points (consecutive points must
   share x or y), and bypasses the router for wires it won't find on its own. `"return": true`

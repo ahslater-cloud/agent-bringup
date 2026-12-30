@@ -41,7 +41,7 @@ Memories and skills that bring a Claude Code agent up to speed on analog/RF circ
 
 | Skill | Needs |
 |---|---|
-| `schematic-figures`, Inkscape route | Python 3, Inkscape 1.x, Arial |
+| `schematic-figures`, Inkscape route | Python 3 with Pillow, Inkscape 1.x, Arial |
 | `schematic-figures`, Visio route | Windows, desktop Visio, Python as `python` on `PATH` |
 | `ltspice-circuit-design` | LTspice to run netlists; `check_asc.py` needs Python 3 and LTspice's unpacked symbol library in `%LOCALAPPDATA%\LTspice\lib\sym` |
 | `engineering-practices` | Nothing for the rules; KiCad for boards |

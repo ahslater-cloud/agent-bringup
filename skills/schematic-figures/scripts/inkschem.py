@@ -12,6 +12,7 @@ INK = next((p for p in (os.environ.get("INKSCAPE"), r"C:\Program Files\Inkscape\
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 SVGNS = "http://www.w3.org/2000/svg"
 WIRE, SYM, FS = 1.0, 1.5, 8.5
+P = 9.5                                                # line pitch of a designator-over-value label
 ET.register_namespace("", SVGNS); ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
 _LIB = {s.get("id"): s for s in ET.parse(LIB).getroot().iter(f"{{{SVGNS}}}symbol")}
 
@@ -139,6 +140,35 @@ class Sch:
         self.labels.append(f'<text x="{x:g}" y="{y:g}" style="font-family:Arial;font-weight:bold;font-size:{FS}px;'
                            f'text-anchor:{anchor}" xml:space="preserve">{t}</text>')
 
+    def part_label(self, x, y, ref, value, side="start"):
+        """Designator over value, two lines. (x, y) = where a single label would go.
+        side "start"/"end": beside a vertical part, block centered on y; "above"/"below": centered on x, value/name nearest the body."""
+        dy = {"start": (-P / 2, P / 2), "end": (-P / 2, P / 2), "above": (-P, 0), "below": (0, P)}[side]
+        anchor = side if side in ("start", "end") else "middle"
+        self.label(x, y + dy[0], ref, anchor)
+        self.label(x, y + dy[1], value, anchor)
+
+    def check_text(self, m=0.8):
+        """Text boxes (measured in Arial Bold) that touch other text, a symbol body or a wire."""
+        from PIL import ImageFont
+        f = ImageFont.truetype("arialbd.ttf", 100)
+        boxes, bad = [], []
+        for t in self.labels:
+            e = ET.fromstring(t.replace("xml:space", "space"))
+            w = (e.text and f.getlength(e.text) or 0) + sum(
+                f.getlength(c.text or "") * (0.7 if "70%" in c.get("style", "") else 1) for c in e)
+            w *= FS / 100
+            x, y = float(e.get("x")), float(e.get("y"))
+            x0 = {"start": x, "middle": x - w / 2, "end": x - w}[e.get("style").rsplit("text-anchor:", 1)[1]]
+            boxes.append(("".join(e.itertext()), (x0, y - 0.72 * FS, x0 + w, y + (0.2 * FS if len(e) else 0))))
+        hit = lambda a, b: a[0] < b[2] + m and b[0] < a[2] + m and a[1] < b[3] + m and b[1] < a[3] + m
+        for i, (t, b) in enumerate(boxes):
+            bad += [f"text '{t}' touches text '{u}'" for u, c in boxes[i + 1:] if hit(b, c)]
+            bad += [f"text '{t}' touches {n}" for n, c, _ in self.bodies if hit(b, c)]
+            bad += [f"text '{t}' touches wire {p}->{q}" for p, q in self.segs
+                    if hit(b, (min(p[0], q[0]), min(p[1], q[1]), max(p[0], q[0]), max(p[1], q[1])))]
+        return bad
+
     def check(self, m=0.75):
         """Every wire meeting a symbol pin must leave it along the pin's outward direction, and
         no other wire may cross a symbol's bounding box (shrunk by m pt). Returns problems."""
@@ -167,6 +197,8 @@ class Sch:
         x0, y0, w, h = box
         bad = self.check()
         assert not bad, "layout check failed:\n  " + "\n  ".join(bad)
+        for b in self.check_text():
+            print("TEXT:", b)
         defs = "".join(ET.tostring(_LIB[s], encoding="unicode") for s in sorted(self.used))
         layer = lambda n, b: f'<g inkscape:groupmode="layer" inkscape:label="{n}" id="layer_{n}">{"".join(b)}</g>\n'
         svg = f'''<?xml version="1.0" encoding="UTF-8" standalone="no"?>

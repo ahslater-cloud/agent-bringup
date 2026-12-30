@@ -60,7 +60,7 @@ s.raw(name, "<g>...</g>")                  # raw SVG
 
 ## Style
 
-- **Labels:** bold Arial; names are an italic letter with upright subscript, numbers and units upright. One label per part: the value when it is known, else the name.
+- **Labels:** bold Arial; names are an italic letter with upright subscript, numbers and units upright. One label per part: the value when it is known, else the name. Exception: a part that an equation, table or the text refers to gets both, name stacked over value (`s.part_label`): beside a vertical part, centered above a horizontal one.
 - **Label position:** beside the body, centered, about half a character away. Labels below a part need more offset (about 10-11 pt) than labels above (about 8 pt).
 - **Strokes:** wires 1 pt, bodies 1.5 pt, terminal circles at wire weight. Parallel strokes in a symbol clear by at least one stroke width.
 - **Dots** only at T-junctions. Port = small hollow circle. Bond pad = boxed X (`Pad`).
